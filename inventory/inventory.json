@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "source_rows": 250,
  "kept": 247,
  "cars": [
@@ -1193,7 +1193,7 @@
    "year": 2026,
    "make": "Cadillac",
    "model": "Escalade ESV",
-   "trim": "Platinum Sport",
+   "trim": "",
    "condition": "New",
    "body": "SUV",
    "photos": [
@@ -1204,7 +1204,6 @@
     "photos/C15147/site-05.jpg"
    ],
    "ext_color": "Vibrant White Tricoat",
-   "int_color": "Sheer Gray With Jet Black Accents, Full Semi-Aniline Leather Seats With Faceted Quilting",
    "vin": "1GYS9RKL7TR456873",
    "price": 142085
   },
@@ -3822,8 +3821,7 @@
    "miles": 45800,
    "ext_color": "Mosaic Black Metallic",
    "int_color": "Jet Black, Perforated Leather-Appointed Seat Trim",
-   "vin": "1GNEVKKW9NJ188062",
-   "new_arrival": true
+   "vin": "1GNEVKKW9NJ188062"
   },
   {
    "stock": "CT2301A",
@@ -4544,5 +4542,5 @@
    "vin": "7SVAAABA4TX084659"
   }
  ],
- "prices_checked_at": "2026-11-29T14:23:00Z"
+ "prices_checked_at": "2026-11-30T14:23:00Z"
 }
