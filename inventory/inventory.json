@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03",
- "source_rows": 257,
- "kept": 256,
+ "updated": "2026-12-04",
+ "source_rows": 258,
+ "kept": 257,
  "cars": [
   {
    "stock": "C14884",
@@ -1196,26 +1196,6 @@
    "price": 116880
   },
   {
-   "stock": "C15269",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "ESCALADE IQ",
-   "trim": "Sport",
-   "condition": "New",
-   "body": "EV",
-   "photos": [
-    "photos/C15269/site-01.jpg",
-    "photos/C15269/site-02.jpg",
-    "photos/C15269/site-03.jpg",
-    "photos/C15269/site-04.jpg",
-    "photos/C15269/site-05.jpg"
-   ],
-   "ext_color": "Luna Metallic (No Longer Available To Order)",
-   "int_color": "Backen Black With Santorini Accents, Inteluxe Seats With Fjord (Chevron) Quilting Pattern",
-   "vin": "1GYTEEKL5TU108611",
-   "price": 115545
-  },
-  {
    "stock": "C15365",
    "year": 2026,
    "make": "Cadillac",
@@ -1249,6 +1229,20 @@
    "int_color": "Black With Medium Dark Cinder Grey, Nouveauluxe Seats With Carrington Falls Perforated Pattern",
    "vin": "1GYLEKKL7TU109404",
    "price": 158995
+  },
+  {
+   "stock": "C15350",
+   "year": 2026,
+   "make": "Cadillac",
+   "model": "ESCALADE IQL",
+   "trim": "Premium Sport",
+   "condition": "New",
+   "body": "EV",
+   "photos": [],
+   "ext_color": "Black Raven",
+   "int_color": "Black With Medium Dark Cinder Grey, Nouveauluxe Seats With Carrington Falls Perforated Pattern",
+   "vin": "1GYLEMKL5TU109834",
+   "price": 170565
   },
   {
    "stock": "C15215",
@@ -2047,7 +2041,7 @@
    "year": 2026,
    "make": "Cadillac",
    "model": "XT5",
-   "trim": "Premium Luxury",
+   "trim": "",
    "condition": "New",
    "body": "SUV",
    "photos": [
@@ -2058,7 +2052,6 @@
     "photos/C14834/site-05.jpg"
    ],
    "ext_color": "Crystal White Tricoat",
-   "int_color": "Cirrus, Leather Seating Surfaces With Mini-Perforated Inserts",
    "vin": "1GYKNDRS5TZ125415",
    "price": 62919
   },
@@ -2246,6 +2239,20 @@
    "price": 56795
   },
   {
+   "stock": "C15351",
+   "year": 2026,
+   "make": "Cadillac",
+   "model": "XT5",
+   "trim": "Premium Luxury",
+   "condition": "New",
+   "body": "SUV",
+   "photos": [],
+   "ext_color": "Radiant Red Tintcoat",
+   "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
+   "vin": "1GYKNDRS4TZ127687",
+   "price": 66195
+  },
+  {
    "stock": "C15352",
    "year": 2026,
    "make": "Cadillac",
@@ -2258,6 +2265,21 @@
    "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
    "vin": "1GYKNDRS7TZ127263",
    "price": 61520
+  },
+  {
+   "stock": "C15360",
+   "year": 2026,
+   "make": "Cadillac",
+   "model": "XT5",
+   "trim": "Premium Luxury",
+   "condition": "New",
+   "body": "SUV",
+   "photos": [],
+   "ext_color": "Opulent Blue Metallic",
+   "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
+   "vin": "1GYKNDRS8TZ128776",
+   "new_arrival": true,
+   "price": 61095
   },
   {
    "stock": "C15361",
@@ -2908,6 +2930,7 @@
    "ext_color": "Aegean Stone",
    "int_color": "Jet Black, Leather Seating Surfaces With Precision Perforated Inserts",
    "vin": "1GYS9FKL5TR411025",
+   "new_arrival": true,
    "price": 113880
   },
   {
@@ -3066,21 +3089,6 @@
    "ext_color": "Stellar Black Metallic",
    "int_color": "Juniper With Sky Cool Gray Accents, Full Leather Seat Trim With Perforated Inserts",
    "vin": "1GYKPYRL9TZ310707"
-  },
-  {
-   "stock": "DC15039",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "LYRIQ",
-   "trim": "Signature Luxury",
-   "condition": "Demo",
-   "body": "EV",
-   "photos": [],
-   "miles": 5400,
-   "ext_color": "Emerald Lake Metallic",
-   "int_color": "Juniper With Sky Cool Gray Accents, Full Leather Seat Trim With Perforated Inserts",
-   "vin": "1GYKPTRL0TZ310789",
-   "price": 72635
   },
   {
    "stock": "DC15048",
@@ -3311,6 +3319,24 @@
    "new_arrival": true
   },
   {
+   "stock": "C15096A",
+   "year": 2023,
+   "make": "Audi",
+   "model": "SQ8",
+   "trim": "Prestige",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [
+    "photos/C15096A/site-01.jpg",
+    "photos/C15096A/site-02.jpg",
+    "photos/C15096A/site-03.jpg",
+    "photos/C15096A/site-04.jpg",
+    "photos/C15096A/site-05.jpg"
+   ],
+   "miles": 32400,
+   "vin": "WA1CWBF16PD045383"
+  },
+  {
    "stock": "B19151B",
    "year": 2022,
    "make": "Buick",
@@ -3398,20 +3424,6 @@
    "ext_color": "Ebony Twilight Metallic",
    "int_color": "Ebony With Ebony Interior Accents, Cloth With Leatherette Seat Trim",
    "vin": "KL4MMESL6PB116676"
-  },
-  {
-   "stock": "B19440A",
-   "year": 2022,
-   "make": "Buick",
-   "model": "Encore GX",
-   "trim": "Select",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 39100,
-   "ext_color": "Cinnabar Metallic",
-   "int_color": "Ebony With Ebony Interior Accents, Cloth With Leatherette Seat Trim",
-   "vin": "KL4MMESLXNB118217"
   },
   {
    "stock": "CX3337",
@@ -3526,7 +3538,7 @@
    "condition": "Pre-owned",
    "body": "SUV",
    "photos": [],
-   "miles": 9200,
+   "miles": 10200,
    "ext_color": "Vibrant White Tricoat",
    "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
    "vin": "1GYS9HK99TR175768"
@@ -3733,6 +3745,7 @@
    "condition": "Pre-owned",
    "body": "SUV",
    "photos": [],
+   "miles": 79500,
    "ext_color": "Silver Coast Metallic",
    "int_color": "Shale/Cocoa, Soleil Keisel Leather Seating Surfaces Mini-Perforation",
    "vin": "2G61P5S38E9134503",
@@ -3754,24 +3767,18 @@
    "new_arrival": true
   },
   {
-   "stock": "CT2293",
-   "year": 2026,
+   "stock": "B19205A",
+   "year": 2025,
    "make": "Chevrolet",
    "model": "Equinox",
-   "trim": "LT",
+   "trim": "ACTIV",
    "condition": "Pre-owned",
    "body": "SUV",
-   "photos": [
-    "photos/CT2293/site-01.jpg",
-    "photos/CT2293/site-02.jpg",
-    "photos/CT2293/site-03.jpg",
-    "photos/CT2293/site-04.jpg",
-    "photos/CT2293/site-05.jpg"
-   ],
-   "miles": 8000,
-   "ext_color": "Summit White",
-   "int_color": "Black, Cloth Seat Trim",
-   "vin": "3GNAXHEG7TL290756"
+   "photos": [],
+   "miles": 22000,
+   "ext_color": "Reef Blue Metallic",
+   "int_color": "Maple Sugar, Sueded Microfiber Seat Trim",
+   "vin": "3GNAXSEG2SL137360"
   },
   {
    "stock": "CT2323",
@@ -4293,6 +4300,7 @@
    "condition": "Pre-owned",
    "body": "SUV",
    "photos": [],
+   "miles": 50300,
    "ext_color": "Crimson Red Tintcoat",
    "int_color": "Cocoa/Shale, Perforated Leather-Appointed Seat Trim",
    "vin": "1GKS1HKJXJR186612",
@@ -4600,5 +4608,5 @@
    "vin": "7SVAAABA4TX084659"
   }
  ],
- "prices_checked_at": "2026-12-03T14:23:00Z"
+ "prices_checked_at": "2026-12-04T13:47:58Z"
 }
