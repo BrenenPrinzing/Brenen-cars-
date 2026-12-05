@@ -13,9 +13,9 @@ SITE_HEADERS = ["stock_number", "year", "make", "model", "trim", "condition", "p
 DC_HEADERS = ["Vehicle", "Sold", "Delivered", "Trim", "Stock Number", "Pricing", "Msrp", "Leads",
               "Deals", "Age"]
 #            stock      website  DriveCentric
-CARS = [("CP60001", "30620", "30000"),   # used, fee added: price shown
-        ("CP60002", "25000", "25000"),   # used, website equals DC: no fee added
-        ("CP60003", "41000", "40000"),   # used, website $380 higher than DC + fee
+CARS = [("CP60001", "30620", "30000"),   # used, DC without the fee: price shown
+        ("CP60002", "25000", "25000"),   # used, DC carries the fee (vAuto): price shown
+        ("CP60003", "41000", "40000"),   # used, website $1,000 higher than DC
         ("CP60004", "", "19000"),        # used, no website price
         ("C51001", "60000", "60500"),    # new, website $500 lower
         ("C51002", "70000", "")]         # new, no DriveCentric price
@@ -49,14 +49,12 @@ def test_each_hidden_price_says_which_side_is_off(tmp_path):
     write_inputs(tmp_path)
     assert run(tmp_path, "--price-report", str(tmp_path / "summary.md")) == 0
     md = (tmp_path / "summary.md").read_text()
-    assert "1 of 6 cars show a price; 5 say \"Text me for price\"" in md
+    assert "2 of 6 cars show a price; 4 say \"Text me for price\"" in md
     rows = {line.split(" | ")[0].strip("| "): line for line in md.splitlines() if line.startswith("| C")}
-    assert set(rows) == {"CP60002", "CP60003", "CP60004", "C51001", "C51002"}   # CP60001 is priced
-    assert "website equals DriveCentric (no $620 fee added)" in rows["CP60002"]
-    assert "$25,000 | $25,000" in rows["CP60002"]
-    assert "website is $380 higher than DriveCentric + $620 fee" in rows["CP60003"]
+    assert set(rows) == {"CP60003", "CP60004", "C51001", "C51002"}      # CP60001/2 are priced
+    assert "$41,000 | $40,000 | website is $1,000 higher than DriveCentric" in rows["CP60003"]
     assert "no price on the dealer website" in rows["CP60004"]
-    assert "website is $500 lower than DriveCentric |" in rows["C51001"]        # no fee on new
+    assert "website is $500 lower than DriveCentric |" in rows["C51001"]
     assert "no price in DriveCentric" in rows["C51002"]
 
 
@@ -98,7 +96,7 @@ def test_no_report_without_a_place_to_put_it(tmp_path):
 
 def many(n_priced, n_hidden):
     return ([(f"CP6{i:04d}", str(20620 + i), str(20000 + i)) for i in range(n_priced)]
-            + [(f"CP7{i:04d}", str(20000 + i), str(20000 + i)) for i in range(n_hidden)])
+            + [(f"CP7{i:04d}", str(21000 + i), str(20000 + i)) for i in range(n_hidden)])
 
 
 def test_bulk_price_drop_raises_an_actions_warning(tmp_path, monkeypatch, capsys):

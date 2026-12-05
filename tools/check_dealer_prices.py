@@ -330,12 +330,12 @@ def print_report(doc: dict, export_prices: dict, out=None, fee: int = 0) -> None
             continue
         ok += 1
         mine = export_prices.get(stock, 0)
-        if mine > 0 and mine + fee == c["price"]:
+        if mine > 0 and c["price"] in (mine, mine + fee):   # vAuto sync: equal also matches
             match += 1
         else:
             problems.append(f"  {stock}: mismatch (DriveCentric ${mine:,} + ${fee:,} fee vs site ${c['price']:,})")
     print(f"Checked {len(doc['checks'])} cars: {ok} listed with a price, {match} match "
-          f"DriveCentric plus the fee.", file=out)
+          f"DriveCentric (with or without the fee).", file=out)
     if problems:
         print("Price will be hidden (\"Text me for price\") for:", file=out)
         print("\n".join(problems), file=out)

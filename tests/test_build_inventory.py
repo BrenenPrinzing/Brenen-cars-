@@ -371,11 +371,11 @@ def test_fee_applies_to_pre_owned_only(rows):
          "C51240": ok(64610),       # new, site is $620 higher: no match
          "DC50111": ok(48500),      # demo, equal: match
          "CP60123": ok(39615),      # pre-owned, 38,995 + 620: match
-         "CP60200": ok(29900),      # pre-owned, equal (no fee added): no match
+         "CP60200": ok(29900),      # pre-owned, equal (vAuto sync, Dec 2026): match
          "T4321": ok(34521)}        # pre-owned, off by $621: no match
     cars = by_stock(build(rows, price_checks=c, config=FEE_CONFIG)[0])
     assert {s: cars[s]["price"] for s in cars if "price" in cars[s]} == {
-        "C51234": 118990, "DC50111": 48500, "CP60123": 39615}
+        "C51234": 118990, "DC50111": 48500, "CP60123": 39615, "CP60200": 29900}
 
 
 def test_site_list_paired_with_drivecentric_file(tmp_path, capsys):

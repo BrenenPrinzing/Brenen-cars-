@@ -369,9 +369,11 @@ def admin_fee(config: dict | None) -> int:
 def verified_price(export_price: int, check: dict | None, now: dt.datetime, fee: int = 0):
     """Return (price or None, reason). Publish only on an exact, fresh match.
 
-    Pre-owned: the dealer site lists the price with the admin fee, DriveCentric without,
-    so a match is DriveCentric + fee == site price. New and demo: the caller passes fee 0
-    and the two must be equal. Always to the dollar; the site price is what gets published.
+    Pre-owned: the dealer site lists the price with the admin fee. DriveCentric either
+    carries that same price (vAuto syncs both since Dec 2, 2026) or the price without the
+    fee, so a match is site == DriveCentric or site == DriveCentric + fee. New and demo:
+    the caller passes fee 0 and the two must be equal. Always to the dollar; the site
+    price is what gets published.
     """
     if not check:
         return None, "no dealer-site check"
@@ -388,7 +390,7 @@ def verified_price(export_price: int, check: dict | None, now: dt.datetime, fee:
         return None, "check has no time"
     if age >= PRICE_MAX_AGE or age < dt.timedelta(minutes=-5):
         return None, "check is over 24 hours old"
-    if listed != export_price + fee:
+    if listed != export_price and listed != export_price + fee:
         plus = f" + ${fee:,} fee" if fee else ""
         return None, f"mismatch (DriveCentric ${export_price:,}{plus} vs site ${listed:,})"
     return listed, "match"
@@ -667,14 +669,11 @@ def gap_note(item: dict) -> str:
         return "no price in DriveCentric"
     if item.get("reason") == "check is over 24 hours old":
         return "website price is over 24 hours old"
-    gap = site - (dc + fee)
-    if gap == 0:
+    gap = site - dc
+    if gap == 0 or (fee and gap == fee):
         return item.get("reason") or "unknown"
-    if fee and site == dc:
-        return f"website equals DriveCentric (no ${fee:,} fee added)"
     side = "higher" if gap > 0 else "lower"
-    expect = f"DriveCentric + ${fee:,} fee" if fee else "DriveCentric"
-    return f"website is ${abs(gap):,} {side} than {expect}"
+    return f"website is ${abs(gap):,} {side} than DriveCentric"
 
 
 def previous_priced(path: Path) -> int | None:

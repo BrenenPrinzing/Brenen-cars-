@@ -60,8 +60,10 @@ at brenenprinzing.com. It is standalone: not part of Keyhand, no Keyhand service
 ## Prices (R3)
 
 - A price shows only when the site pull is under 24 hours old and:
-  - pre-owned: the DriveCentric price is exactly $620 less than the dealer-site price
-    (the $620 Administrative Fee);
+  - pre-owned: the DriveCentric price equals the dealer-site price, or is exactly $620
+    less (the $620 Administrative Fee). The dealer site always includes the fee. Since
+    the switch to vAuto (first seen Dec 2, 2026) DriveCentric carries the same
+    fee-included price; cars not yet synced still show it without the fee. (Dec 5, 2026)
   - new and demo: the two prices are equal to the dollar.
   The dealer-site price is the one shown. Anything else says "Text me for price".
   (Nov 12, 2026)
