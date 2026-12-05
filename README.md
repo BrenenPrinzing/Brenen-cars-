@@ -104,8 +104,9 @@ photos, never links to the dealer's) or `engine`.
 
 **Price rule (Brenen, Nov 12).** A price shows only when the pull is under 24 hours
 old and:
-- **Pre-owned:** DriveCentric's price is exactly $620 (`dealer_site.admin_fee`, the
-  Administrative Fee) less than the site price.
+- **Pre-owned:** DriveCentric's price equals the site price, or is exactly $620
+  (`dealer_site.admin_fee`, the Administrative Fee) less. The site price always
+  includes the fee; since the switch to vAuto (Dec 2026) DriveCentric carries it too.
 - **New and demo:** DriveCentric's price equals the site price to the dollar. The site
   adds no fee to these.
 

@@ -60,13 +60,20 @@ at brenenprinzing.com. It is standalone: not part of Keyhand, no Keyhand service
 ## Prices (R3)
 
 - A price shows only when the site pull is under 24 hours old and:
-  - pre-owned: the DriveCentric price is exactly $620 less than the dealer-site price
-    (the $620 Administrative Fee);
+  - pre-owned: the DriveCentric price equals the dealer-site price, or is exactly $620
+    less (the $620 Administrative Fee). The dealer site always includes the fee. Since
+    the switch to vAuto (first seen Dec 2, 2026) DriveCentric carries the same
+    fee-included price; cars not yet synced still show it without the fee. (Dec 5, 2026)
   - new and demo: the two prices are equal to the dollar.
   The dealer-site price is the one shown. Anything else says "Text me for price".
   (Nov 12, 2026)
 - The fine print in `price_disclaimer` goes under every price and in the footer.
 - No payment estimates, no "from $", no "sale" language. Ever.
+- Every refresh lists each car shown as "Text me for price" with its dealer-site
+  price, its DriveCentric price and which side is off, in the private repo's run
+  summary only. It holds DriveCentric prices, so it never goes in this repo (the tool
+  refuses a path inside it). A warning goes up when 20 or more cars lose their price in
+  one refresh. (Dec 5, 2026)
 
 ## Images (R4, R5)
 
