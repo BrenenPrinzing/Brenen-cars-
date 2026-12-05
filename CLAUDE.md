@@ -67,6 +67,11 @@ at brenenprinzing.com. It is standalone: not part of Keyhand, no Keyhand service
   (Nov 12, 2026)
 - The fine print in `price_disclaimer` goes under every price and in the footer.
 - No payment estimates, no "from $", no "sale" language. Ever.
+- Every refresh lists each car shown as "Text me for price" with its dealer-site
+  price, its DriveCentric price and which side is off, in the private repo's run
+  summary only. It holds DriveCentric prices, so it never goes in this repo (the tool
+  refuses a path inside it). A warning goes up when 20 or more cars lose their price in
+  one refresh. (Dec 5, 2026)
 
 ## Images (R4, R5)
 

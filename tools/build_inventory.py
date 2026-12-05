@@ -20,6 +20,7 @@ import argparse
 import csv
 import datetime as dt
 import json
+import os
 import re
 import struct
 import sys
@@ -512,7 +513,7 @@ def build(rows: list[dict], *, exclude: set[str] = frozenset(), photos_dir: Path
     price_checks = price_checks or {}
     warnings: list[str] = []
     kept, dropped = filter_rows(rows, set(exclude))
-    cars, review, hidden_prices, check_times = [], [], [], []
+    cars, review, hidden_prices, check_times, no_price = [], [], [], [], []
     fee = admin_fee(config)
     gone, gone_warning = gone_from_dealer_site(kept, price_checks, now)
     if gone_warning:
@@ -556,8 +557,14 @@ def build(rows: list[dict], *, exclude: set[str] = frozenset(), photos_dir: Path
         if price:
             car["price"] = price
             check_times.append(parse_time(check["checked_at"]))
-        elif check:
-            hidden_prices.append((stock, reason))
+        else:
+            if check:
+                hidden_prices.append((stock, reason))
+            no_price.append({
+                "stock": stock, "car": " ".join(str(x) for x in (year, model, car["trim"]) if x),
+                "condition": condition, "reason": reason,
+                "site": (check or {}).get("price") if (check or {}).get("status") == "ok" else None,
+                "dc": dc_price or None, "fee": fee if condition == "Pre-owned" else 0})
         carfax = (check or {}).get("carfax_url")
         if carfax and (check or {}).get("status") == "ok" and is_carfax_url(carfax):
             car["carfax_url"] = carfax
@@ -586,7 +593,7 @@ def build(rows: list[dict], *, exclude: set[str] = frozenset(), photos_dir: Path
     validate(inventory)
     report = {"dropped": dropped, "review": review, "hidden_prices": hidden_prices,
               "gone": sorted(gone),
-              "warnings": warnings,
+              "warnings": warnings, "no_price": no_price,
               "priced": sum(1 for c in cars if "price" in c)}
     return inventory, report
 
@@ -642,6 +649,85 @@ def print_report(inventory: dict, report: dict, out=None, list_deals: bool = Fal
         print(f"WARNING: {w}", file=out)
 
 
+# --- Why-no-price report (Brenen, Dec 5, 2026) ---------------------------------------
+# Lists every car shown as "Text me for price" with both prices, so it is clear which
+# side to fix. It holds DriveCentric prices, so it never goes in this public repo: in the
+# refresh it is added to the private repo's run summary ($GITHUB_STEP_SUMMARY).
+
+# Warn when this many more cars lose their price than the last refresh had hidden.
+PRICE_DROP_ALERT = 20
+
+
+def gap_note(item: dict) -> str:
+    """Plain words for one hidden price: which side is off, and by how much."""
+    site, dc, fee = item.get("site"), item.get("dc"), item.get("fee") or 0
+    if not site:
+        return "no price on the dealer website"
+    if not dc:
+        return "no price in DriveCentric"
+    if item.get("reason") == "check is over 24 hours old":
+        return "website price is over 24 hours old"
+    gap = site - (dc + fee)
+    if gap == 0:
+        return item.get("reason") or "unknown"
+    if fee and site == dc:
+        return f"website equals DriveCentric (no ${fee:,} fee added)"
+    side = "higher" if gap > 0 else "lower"
+    expect = f"DriveCentric + ${fee:,} fee" if fee else "DriveCentric"
+    return f"website is ${abs(gap):,} {side} than {expect}"
+
+
+def previous_priced(path: Path) -> int | None:
+    """How many cars showed a price in the inventory.json being replaced (None if unknown)."""
+    try:
+        cars = json.loads(path.read_text(encoding="utf-8"))["cars"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    return sum(1 for c in cars if isinstance(c, dict) and "price" in c)
+
+
+def price_drop_alert(before: int | None, after: int, limit: int = PRICE_DROP_ALERT) -> str | None:
+    if before is None or before - after < limit:
+        return None
+    return (f"Prices shown fell from {before} to {after} in one refresh ({before - after} cars "
+            f"now say \"Text me for price\"). Check the why-no-price list in this run's summary.")
+
+
+def why_no_price(inventory: dict, report: dict, alert: str | None = None) -> str:
+    """Markdown for the private run summary."""
+    items = report.get("no_price") or []
+    lines = ["### Why no price", ""]
+    if alert:
+        lines += [f"**{alert}**", ""]
+    lines.append(f"{report['priced']} of {inventory['kept']} cars show a price; "
+                 f"{len(items)} say \"Text me for price\".")
+    if not items:
+        return "\n".join(lines) + "\n"
+    counts: dict[str, int] = {}
+    for it in items:
+        note = gap_note(it)
+        key = re.sub(r"\$[\d,]+ ", "", note)          # "website is higher than ..."
+        counts[key] = counts.get(key, 0) + 1
+    lines += [""] + [f"- {n} × {k}" for k, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+    lines += ["", "<details><summary>Every car</summary>", "",
+              "| Stock | Car | Website | DriveCentric | Why |", "|---|---|---:|---:|---|"]
+    money = lambda v: f"${v:,}" if v else "—"
+    for it in sorted(items, key=lambda i: (CONDITION_ORDER[i["condition"]], i["stock"])):
+        car = it["car"].replace("|", "/")
+        lines.append(f"| {it['stock']} | {car} ({it['condition']}) | {money(it.get('site'))} "
+                     f"| {money(it.get('dc'))} | {gap_note(it)} |")
+    lines += ["", "</details>"]
+    return "\n".join(lines) + "\n"
+
+
+def outside_repo(path: Path) -> bool:
+    try:
+        path.resolve().relative_to(ROOT)
+    except ValueError:
+        return True
+    return False
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("export", type=Path,
@@ -660,7 +746,16 @@ def main(argv=None) -> int:
                     "file has no pulled_at column")
     ap.add_argument("--date", help="value for 'updated' (default: today, UTC)")
     ap.add_argument("--now", help="ISO time used for the 24-hour price check (default: now)")
+    ap.add_argument("--price-report", type=Path,
+                    help="append the why-no-price list (markdown) here; must be outside this "
+                         "repo. Default: $GITHUB_STEP_SUMMARY when set")
     a = ap.parse_args(argv)
+    summary = a.price_report or (Path(os.environ["GITHUB_STEP_SUMMARY"])
+                                 if os.environ.get("GITHUB_STEP_SUMMARY") else None)
+    if summary and not outside_repo(summary):
+        print(f"BUILD FAILED: --price-report {summary} is inside this public repo. It holds "
+              f"DriveCentric prices; write it outside the repo.", file=sys.stderr)
+        return 1
     try:
         rows = read_export(a.export)
         held = []
@@ -675,8 +770,16 @@ def main(argv=None) -> int:
     except BuildError as e:
         print(f"BUILD FAILED: {e}", file=sys.stderr)
         return 1
+    before = previous_priced(a.out)
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_text(dumps(inventory), encoding="utf-8", newline="\n")
+    alert = price_drop_alert(before, report["priced"])
+    if alert:
+        print(f"::warning title=Prices dropped::{alert}" if os.environ.get("GITHUB_ACTIONS")
+              else f"WARNING: {alert}")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(why_no_price(inventory, report, alert))
     print_report(inventory, report, list_deals=a.list_deals)
     if held:
         print(f"HELD: {len(held)} cars on the site list are not in DriveCentric yet and are "
