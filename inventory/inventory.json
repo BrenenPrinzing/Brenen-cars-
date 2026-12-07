@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06",
- "source_rows": 254,
- "kept": 253,
+ "updated": "2026-12-07",
+ "source_rows": 251,
+ "kept": 250,
  "cars": [
   {
    "stock": "C14884",
@@ -3290,20 +3290,6 @@
    "price": 20967
   },
   {
-   "stock": "C15135A",
-   "year": 2017,
-   "make": "Audi",
-   "model": "Q7",
-   "trim": "Premium",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 96800,
-   "vin": "WA1AAAF70HD028259",
-   "new_arrival": true,
-   "price": 14472
-  },
-  {
    "stock": "C14998B",
    "year": 2019,
    "make": "Audi",
@@ -3538,6 +3524,21 @@
    "price": 57701
   },
   {
+   "stock": "C15328A",
+   "year": 2022,
+   "make": "Cadillac",
+   "model": "Escalade",
+   "trim": "Luxury",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 90500,
+   "ext_color": "Black Raven",
+   "int_color": "Jet Black, Inteluxe Seats",
+   "vin": "1GYS4AKL2NR130840",
+   "new_arrival": true
+  },
+  {
    "stock": "DC15056A",
    "year": 2022,
    "make": "Cadillac",
@@ -3557,21 +3558,6 @@
    "int_color": "Jet Black, Leather Seating Surfaces With Precision Perforated Inserts",
    "vin": "1GYS4BKL4NR331323",
    "price": 50706
-  },
-  {
-   "stock": "CP2044",
-   "year": 2021,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Premium Luxury Platinum",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 47800,
-   "ext_color": "Black Raven",
-   "int_color": "Whisper Beige With Gideon Accents, Full Leather Seats With Semi-Aniline Leather Seating Surfaces With Mini-Chevron Perforated Inserts",
-   "vin": "1GYS4DKL8MR199449",
-   "price": 60712
   },
   {
    "stock": "C15172A",
@@ -3638,21 +3624,6 @@
    "int_color": "Sky Cool Gray With Santorini Blue Accents, Inteluxe Seat Trim With Perforated Inserts",
    "vin": "1GYKPVRL7RZ107824",
    "price": 43184
-  },
-  {
-   "stock": "CP2015",
-   "year": 2023,
-   "make": "Cadillac",
-   "model": "XT4",
-   "trim": "AWD Sport",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 83000,
-   "ext_color": "Stellar Black Metallic",
-   "int_color": "Light Wheat/Jet Black With Red Accents, Leather Seating Surfaces With Mini-Perforated Inserts",
-   "vin": "1GYFZFR45PF105336",
-   "price": 24947
   },
   {
    "stock": "CT2298A",
@@ -4187,19 +4158,19 @@
    "price": 52072
   },
   {
-   "stock": "CP2026",
-   "year": 2015,
+   "stock": "CP2035A",
+   "year": 2021,
    "make": "GMC",
    "model": "Sierra 2500 HD",
-   "trim": "Denali",
+   "trim": "AT4",
    "condition": "Pre-owned",
    "body": "Truck",
    "photos": [],
-   "miles": 139700,
-   "ext_color": "Onyx Black",
-   "int_color": "Jet Black, Perforated Leather-Appointed Seat Trim",
-   "vin": "1GT120E81FF657909",
-   "price": 31275
+   "miles": 90200,
+   "ext_color": "Black Meet Kettle Metallic",
+   "int_color": "4Sb--Leather, Jet Black / Kalahari, Interior Trim",
+   "vin": "1GT49PEYXMF234177",
+   "price": 49270
   },
   {
    "stock": "CX3343",
@@ -4215,22 +4186,6 @@
    "int_color": "After Dark, Perforated Leather-Appointed Seat Trim",
    "vin": "3GKALZEG6TL431976",
    "price": 38628
-  },
-  {
-   "stock": "B19272A",
-   "year": 2024,
-   "make": "GMC",
-   "model": "Terrain",
-   "trim": "SLE",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 17000,
-   "ext_color": "Sterling Metallic",
-   "int_color": "Jet Black, Premium Cloth Seat Trim",
-   "vin": "3GKALMEG4RL387813",
-   "new_arrival": true,
-   "price": 21744
   },
   {
    "stock": "CT2314",
@@ -4267,22 +4222,6 @@
    "int_color": "Teak/Light Shale, Perforated Leather Seating Surfaces",
    "vin": "1GKS1DKL2NR216251",
    "price": 48045
-  },
-  {
-   "stock": "C15155A",
-   "year": 2026,
-   "make": "GMC",
-   "model": "Yukon XL",
-   "trim": "Denali",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 30200,
-   "ext_color": "Onyx Black",
-   "int_color": "Jet Black, Perforated Leather Seating Surfaces",
-   "vin": "1GKS2JKL5TR186820",
-   "new_arrival": true,
-   "price": 72841
   },
   {
    "stock": "CX3296A",
@@ -4344,20 +4283,18 @@
    "price": 22360
   },
   {
-   "stock": "DC15039A",
-   "year": 2018,
-   "make": "Jeep",
-   "model": "Compass",
-   "trim": "Latitude",
+   "stock": "C15336A",
+   "year": 2019,
+   "make": "Hyundai",
+   "model": "Santa Fe",
+   "trim": "Ultimate",
    "condition": "Pre-owned",
    "body": "SUV",
    "photos": [],
-   "miles": 87000,
-   "ext_color": "Jazz Blue Pearlcoat",
-   "int_color": "Black",
-   "vin": "3C4NJDBB3JT168244",
-   "new_arrival": true,
-   "price": 14582
+   "miles": 102000,
+   "ext_color": "Stormy Sea",
+   "int_color": "Espresso/Gray",
+   "vin": "5NMS5CAA6KH066784"
   },
   {
    "stock": "C15204A",
@@ -4379,6 +4316,20 @@
    "int_color": "Global Black",
    "vin": "1C4RJKEG9R8515485",
    "price": 43238
+  },
+  {
+   "stock": "C15240A",
+   "year": 2015,
+   "make": "Jeep",
+   "model": "Wrangler Unlimited",
+   "trim": "Rubicon Hard Rock",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 108200,
+   "ext_color": "Black Clearcoat",
+   "int_color": "Black",
+   "vin": "1C4HJWFG8FL687680"
   },
   {
    "stock": "B18979A",
@@ -4608,5 +4559,5 @@
    "price": 74029
   }
  ],
- "prices_checked_at": "2026-12-06T14:23:00Z"
+ "prices_checked_at": "2026-12-07T13:44:30Z"
 }
