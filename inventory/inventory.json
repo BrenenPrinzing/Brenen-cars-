@@ -4465,8 +4465,7 @@
    "miles": 89100,
    "ext_color": "Delmonico Red Pea",
    "int_color": "Light Mountain Brown/Mountain",
-   "vin": "3C6UR5GL2PG606403",
-   "price": 54620
+   "vin": "3C6UR5GL2PG606403"
   },
   {
    "stock": "B19403A",
@@ -4512,5 +4511,5 @@
    "price": 74029
   }
  ],
- "prices_checked_at": "2026-12-08T13:59:08Z"
+ "prices_checked_at": "2026-12-08T14:23:00Z"
 }
