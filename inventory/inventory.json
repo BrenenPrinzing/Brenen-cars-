@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10",
- "source_rows": 252,
- "kept": 250,
+ "updated": "2026-12-11",
+ "source_rows": 246,
+ "kept": 244,
  "cars": [
   {
    "stock": "C14884",
@@ -128,7 +128,7 @@
    "year": 2026,
    "make": "Cadillac",
    "model": "CT5",
-   "trim": "",
+   "trim": "Premium Luxury",
    "condition": "New",
    "body": "Sedan",
    "photos": [
@@ -139,6 +139,7 @@
     "photos/C15158/site-05.jpg"
    ],
    "ext_color": "Vibrant White Tricoat",
+   "int_color": "Jet Black With Jet Black Accents, Leather Seating Surfaces",
    "vin": "1G6DS5RK5T0124768",
    "price": 58840
   },
@@ -2540,7 +2541,7 @@
    "year": 2026,
    "make": "Cadillac",
    "model": "CT5",
-   "trim": "",
+   "trim": "Sport",
    "condition": "Demo",
    "body": "Sedan",
    "photos": [
@@ -2551,6 +2552,7 @@
     "photos/DC15288/site-05.jpg"
    ],
    "ext_color": "Argent Silver Metallic",
+   "int_color": "Jet Black With Jet Black Accents, Leather Seating Surfaces",
    "vin": "1G6DU5RK9T0127506",
    "price": 63915
   },
@@ -2820,7 +2822,6 @@
    "ext_color": "Aegean Stone",
    "int_color": "Jet Black, Leather Seating Surfaces With Precision Perforated Inserts",
    "vin": "1GYS9FKL5TR411025",
-   "new_arrival": true,
    "price": 113880
   },
   {
@@ -3241,20 +3242,7 @@
    "photos": [],
    "miles": 80800,
    "vin": "WA1AAAGE8MB024866",
-   "price": 20967
-  },
-  {
-   "stock": "C14998B",
-   "year": 2019,
-   "make": "Audi",
-   "model": "Q8",
-   "trim": "Prestige",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 63100,
-   "vin": "WA1FVAF18KD042715",
-   "price": 28519
+   "price": 20852
   },
   {
    "stock": "C15096A",
@@ -3491,36 +3479,6 @@
    "price": 49435
   },
   {
-   "stock": "CP2046",
-   "year": 2019,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Luxury",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 95900,
-   "ext_color": "Black Raven",
-   "int_color": "Kona Brown With Jet Black Accents, Leather Seats",
-   "vin": "1GYS4BKJ2KR289132",
-   "new_arrival": true
-  },
-  {
-   "stock": "C15308A",
-   "year": 2023,
-   "make": "Cadillac",
-   "model": "Escalade ESV",
-   "trim": "AWD V-Series",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 24000,
-   "ext_color": "Argent Silver Metallic",
-   "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
-   "vin": "1GYS4SK99PR260725",
-   "price": 105453
-  },
-  {
    "stock": "CP2043",
    "year": 2024,
    "make": "Cadillac",
@@ -3650,7 +3608,7 @@
    "ext_color": "Radiant Red Tintcoat",
    "int_color": "Black, Evotex Seat Trim",
    "vin": "3GNAXPEG5SL304128",
-   "price": 27120
+   "price": 26796
   },
   {
    "stock": "CX3306A",
@@ -3750,21 +3708,6 @@
    "int_color": "Jet Black, Perforated Leather Seating Surfaces 1St And 2Nd Row",
    "vin": "1GNSKGKL4PR390827",
    "price": 49209
-  },
-  {
-   "stock": "CP2039A",
-   "year": 2021,
-   "make": "Chevrolet",
-   "model": "Tahoe",
-   "trim": "High Country",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 108100,
-   "ext_color": "Black",
-   "int_color": "Jet Black, Perforated Leather Seating Surfaces 1St And 2Nd Row",
-   "vin": "1GNSKTKL1MR356073",
-   "new_arrival": true
   },
   {
    "stock": "CX3338",
@@ -3875,27 +3818,6 @@
    "price": 10620
   },
   {
-   "stock": "C15037A",
-   "year": 2025,
-   "make": "Genesis",
-   "model": "GV80",
-   "trim": "3.5T Prestige",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [
-    "photos/C15037A/site-01.jpg",
-    "photos/C15037A/site-02.jpg",
-    "photos/C15037A/site-03.jpg",
-    "photos/C15037A/site-04.jpg",
-    "photos/C15037A/site-05.jpg"
-   ],
-   "miles": 13300,
-   "ext_color": "Vik Black",
-   "int_color": "Vanilla Beige/Smoky Green",
-   "vin": "KMUHEESC7SU247629",
-   "price": 58620
-  },
-  {
    "stock": "CX3341",
    "year": 2026,
    "make": "GMC",
@@ -3957,6 +3879,21 @@
    "int_color": "After Dark, Cloth Seat Trim",
    "vin": "1GKENKRS2SJ260392",
    "price": 30753
+  },
+  {
+   "stock": "C15312A",
+   "year": 2024,
+   "make": "GMC",
+   "model": "Acadia",
+   "trim": "AT4",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 23000,
+   "ext_color": "Ebony Twilight Metallic",
+   "int_color": "Forest Storm W/Mahogany Accents, Cloth/Coretec Seat Trim",
+   "vin": "1GKENPKS6RJ201654",
+   "price": 41523
   },
   {
    "stock": "B18990A",
@@ -4100,7 +4037,7 @@
    "ext_color": "Ebony Twilight Metallic",
    "int_color": "After Dark, Perforated Leather-Appointed Seat Trim",
    "vin": "3GKALZEG6TL431976",
-   "price": 38628
+   "price": 38092
   },
   {
    "stock": "CT2314",
@@ -4151,7 +4088,7 @@
    "ext_color": "Onyx Black",
    "int_color": "Alpine Umber, Full Grain Leather Seating Surfaces",
    "vin": "1GKS2KKL0RR253001",
-   "price": 68815
+   "price": 72619
   },
   {
    "stock": "CX3296A",
@@ -4166,7 +4103,7 @@
    "ext_color": "White Frost Tricoat",
    "int_color": "Alpine Umber, Full Grain Leather Seating Surfaces",
    "vin": "1GKS2KKL0PR446231",
-   "price": 65220
+   "price": 64889
   },
   {
    "stock": "C15347A",
@@ -4224,22 +4161,6 @@
    "ext_color": "Stormy Sea",
    "int_color": "Espresso/Gray",
    "vin": "5NMS5CAA6KH066784"
-  },
-  {
-   "stock": "DC15039A",
-   "year": 2018,
-   "make": "Jeep",
-   "model": "Compass",
-   "trim": "Latitude",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 87000,
-   "ext_color": "Jazz Blue Pearlcoat",
-   "int_color": "Black",
-   "vin": "3C4NJDBB3JT168244",
-   "new_arrival": true,
-   "price": 14582
   },
   {
    "stock": "C15204A",
@@ -4400,21 +4321,6 @@
    "price": 104972
   },
   {
-   "stock": "C15179B",
-   "year": 2009,
-   "make": "Nissan",
-   "model": "Maxima",
-   "trim": "3.5 SV w/Sport Pkg",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 163000,
-   "ext_color": "Super Black",
-   "int_color": "Charcoal",
-   "vin": "1N4AA51E69C819377",
-   "new_arrival": true
-  },
-  {
    "stock": "CT2294A",
    "year": 2020,
    "make": "Nissan",
@@ -4518,5 +4424,5 @@
    "price": 72486
   }
  ],
- "prices_checked_at": "2026-12-10T14:23:00Z"
+ "prices_checked_at": "2026-12-11T13:33:25Z"
 }
