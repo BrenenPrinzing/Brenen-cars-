@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12",
- "source_rows": 247,
- "kept": 246,
+ "updated": "2026-12-13",
+ "source_rows": 244,
+ "kept": 243,
  "cars": [
   {
    "stock": "C14884",
@@ -956,26 +956,6 @@
    "price": 130855
   },
   {
-   "stock": "C15260",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Platinum Sport",
-   "condition": "New",
-   "body": "SUV",
-   "photos": [
-    "photos/C15260/site-01.jpg",
-    "photos/C15260/site-02.jpg",
-    "photos/C15260/site-03.jpg",
-    "photos/C15260/site-04.jpg",
-    "photos/C15260/site-05.jpg"
-   ],
-   "ext_color": "Galactic Gray Metallic",
-   "int_color": "Sheer Gray With Jet Black Accents, Full Semi-Aniline Leather Seats With Faceted Quilting",
-   "vin": "1GYS9GKL3TR461461",
-   "price": 131580
-  },
-  {
    "stock": "C15334",
    "year": 2026,
    "make": "Cadillac",
@@ -1913,7 +1893,7 @@
    "year": 2027,
    "make": "Cadillac",
    "model": "VISTIQ",
-   "trim": "",
+   "trim": "Platinum",
    "condition": "New",
    "body": "EV",
    "photos": [
@@ -1924,6 +1904,7 @@
     "photos/C15318/site-05.jpg"
    ],
    "ext_color": "Vibrant White Tricoat",
+   "int_color": "Kona Brown, Nouveauluxe Seats With Custom Quilted Perforated Inserts And Piping",
    "vin": "1GYC3RML8VZ705705",
    "price": 101500
   },
@@ -2315,6 +2296,21 @@
    "price": 61095
   },
   {
+   "stock": "DC14471",
+   "year": 2026,
+   "make": "Cadillac",
+   "model": "CT5",
+   "trim": "Sport",
+   "condition": "Demo",
+   "body": "Sedan",
+   "photos": [],
+   "miles": 5400,
+   "ext_color": "Summit White",
+   "int_color": "Whisper Beige With Jet Black Accents, Leather Seating Surfaces",
+   "vin": "1G6DU5RK2T0103662",
+   "price": 51915
+  },
+  {
    "stock": "DC14493",
    "year": 2026,
    "make": "Cadillac",
@@ -2535,7 +2531,7 @@
    "condition": "Demo",
    "body": "Sedan",
    "photos": [],
-   "miles": 4900,
+   "miles": 5500,
    "ext_color": "Deep Space Metallic",
    "int_color": "Jet Black With Jet Black Accents, Leather Seating Surfaces",
    "vin": "1G6DS5RK8T0118950",
@@ -3547,20 +3543,6 @@
    "price": 49435
   },
   {
-   "stock": "CP2044",
-   "year": 2021,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Premium Luxury Platinum",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 47800,
-   "ext_color": "Black Raven",
-   "int_color": "Whisper Beige With Gideon Accents, Full Leather Seats With Semi-Aniline Leather Seating Surfaces With Mini-Chevron Perforated Inserts",
-   "vin": "1GYS4DKL8MR199449"
-  },
-  {
    "stock": "CP2043",
    "year": 2024,
    "make": "Cadillac",
@@ -3589,27 +3571,6 @@
    "int_color": "Jet Black, Leather Seating Surfaces",
    "vin": "1GYFZDR49LF029375",
    "price": 18879
-  },
-  {
-   "stock": "CX3340",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "XT5",
-   "trim": "Sport",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [
-    "photos/CX3340/site-01.jpg",
-    "photos/CX3340/site-02.jpg",
-    "photos/CX3340/site-03.jpg",
-    "photos/CX3340/site-04.jpg",
-    "photos/CX3340/site-05.jpg"
-   ],
-   "miles": 9100,
-   "ext_color": "Stellar Black Metallic",
-   "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
-   "vin": "1GYKNHRS9TZ103926",
-   "price": 52526
   },
   {
    "stock": "C15033A",
@@ -4009,27 +3970,6 @@
    "int_color": "Jet Black, Perforated Leather-Appointed Front Seat Trim",
    "vin": "3GTU2PEJ5JG615906",
    "price": 28643
-  },
-  {
-   "stock": "C15149A",
-   "year": 2024,
-   "make": "GMC",
-   "model": "Sierra 2500 HD",
-   "trim": "Denali",
-   "condition": "Pre-owned",
-   "body": "Truck",
-   "photos": [
-    "photos/C15149A/site-01.jpg",
-    "photos/C15149A/site-02.jpg",
-    "photos/C15149A/site-03.jpg",
-    "photos/C15149A/site-04.jpg",
-    "photos/C15149A/site-05.jpg"
-   ],
-   "miles": 73300,
-   "ext_color": "Sterling Metallic",
-   "int_color": "Jet Black, Forge Perforated Leather Seat Trim",
-   "vin": "1GT49REYXRF168345",
-   "price": 58044
   },
   {
    "stock": "B19200A",
@@ -4447,5 +4387,5 @@
    "price": 72486
   }
  ],
- "prices_checked_at": "2026-12-12T14:23:00Z"
+ "prices_checked_at": "2026-12-13T14:13:17Z"
 }
