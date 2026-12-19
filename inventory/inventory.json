@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18",
- "source_rows": 232,
- "kept": 231,
+ "updated": "2026-12-19",
+ "source_rows": 223,
+ "kept": 222,
  "cars": [
   {
    "stock": "C14884",
@@ -358,24 +358,19 @@
    "price": 63915
   },
   {
-   "stock": "C14840",
-   "year": 2027,
+   "stock": "C15375",
+   "year": 2026,
    "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Platinum Sport",
+   "model": "CT5-V",
+   "trim": "V-Series Blackwing",
    "condition": "New",
    "body": "SUV",
-   "photos": [
-    "photos/C14840/site-01.jpg",
-    "photos/C14840/site-02.jpg",
-    "photos/C14840/site-03.jpg",
-    "photos/C14840/site-04.jpg",
-    "photos/C14840/site-05.jpg"
-   ],
-   "ext_color": "Deep Sea Metallic",
-   "int_color": "Sheer Gray With Black Accents, Full Semi-Aniline Leather Seats With Faceted Quilting",
-   "vin": "1GYS9GKL0VR105617",
-   "price": 133109
+   "photos": [],
+   "ext_color": "Argent Silver Metallic",
+   "int_color": "Jet Black With Jet Black Accents, Leather Seating Surfaces",
+   "vin": "1G6D35R64T0811675",
+   "new_arrival": true,
+   "price": 121630
   },
   {
    "stock": "C14843",
@@ -390,20 +385,6 @@
    "int_color": "Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
    "vin": "1GYS9GKL2VR153393",
    "price": 127715
-  },
-  {
-   "stock": "C14844",
-   "year": 2027,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Sport",
-   "condition": "New",
-   "body": "SUV",
-   "photos": [],
-   "ext_color": "Vibrant White Tricoat",
-   "int_color": "Black, Leather Seating Surfaces With Precision Perforated Inserts",
-   "vin": "1GYS9FKL0VR130303",
-   "price": 119015
   },
   {
    "stock": "C14845",
@@ -654,26 +635,6 @@
    "price": 123360
   },
   {
-   "stock": "C15104",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Platinum Sport",
-   "condition": "New",
-   "body": "SUV",
-   "photos": [
-    "photos/C15104/site-01.jpg",
-    "photos/C15104/site-02.jpg",
-    "photos/C15104/site-03.jpg",
-    "photos/C15104/site-04.jpg",
-    "photos/C15104/site-05.jpg"
-   ],
-   "ext_color": "Vibrant White Tricoat",
-   "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
-   "vin": "1GYS9GKL1TR445128",
-   "price": 116685
-  },
-  {
    "stock": "C15105",
    "year": 2026,
    "make": "Cadillac",
@@ -814,26 +775,6 @@
    "price": 168234
   },
   {
-   "stock": "C15148",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Platinum Luxury",
-   "condition": "New",
-   "body": "SUV",
-   "photos": [
-    "photos/C15148/site-01.jpg",
-    "photos/C15148/site-02.jpg",
-    "photos/C15148/site-03.jpg",
-    "photos/C15148/site-04.jpg",
-    "photos/C15148/site-05.jpg"
-   ],
-   "ext_color": "Black Raven",
-   "int_color": "Whisper Beige With Gideon Accents, Full Semi-Aniline Leather Seats With Mini-Chevron Perforated Inserts",
-   "vin": "1GYS9DKLXTR455851",
-   "price": 130065
-  },
-  {
    "stock": "C15162",
    "year": 2026,
    "make": "Cadillac",
@@ -851,7 +792,7 @@
    "ext_color": "Deep Sea Metallic",
    "int_color": "Sheer Gray With Jet Black Accents, Full Semi-Aniline Leather Seats With Faceted Quilting",
    "vin": "1GYS9GKL3TR454154",
-   "price": 116085
+   "price": 131085
   },
   {
    "stock": "C15242",
@@ -892,21 +833,6 @@
    "int_color": "Sheer Gray With Jet Black Accents, Full Semi-Aniline Leather Seats With Faceted Quilting",
    "vin": "1GYS9GKL5TR396791",
    "price": 121130
-  },
-  {
-   "stock": "C14987",
-   "year": 2027,
-   "make": "Cadillac",
-   "model": "Escalade ESV",
-   "trim": "Sport",
-   "condition": "New",
-   "body": "SUV",
-   "photos": [],
-   "ext_color": "Deep Sea Metallic",
-   "int_color": "Whisper Beige With Black Accents, Leather Seating Surfaces With Precision Perforated Inserts",
-   "vin": "1GYS9PKL3VR178805",
-   "new_arrival": true,
-   "price": 123640
   },
   {
    "stock": "C15257",
@@ -1786,7 +1712,7 @@
    "year": 2027,
    "make": "Cadillac",
    "model": "VISTIQ",
-   "trim": "",
+   "trim": "Platinum",
    "condition": "New",
    "body": "EV",
    "photos": [
@@ -1797,6 +1723,7 @@
     "photos/C15318/site-05.jpg"
    ],
    "ext_color": "Vibrant White Tricoat",
+   "int_color": "Kona Brown, Nouveauluxe Seats With Custom Quilted Perforated Inserts And Piping",
    "vin": "1GYC3RML8VZ705705",
    "price": 101500
   },
@@ -1866,7 +1793,6 @@
    "ext_color": "Opulent Blue Metallic",
    "int_color": "Sheer Gray, Inteluxe Seats With Perforated Inserts And Piping",
    "vin": "1GYC3NML1VZ707174",
-   "new_arrival": true,
    "price": 83995
   },
   {
@@ -1881,7 +1807,6 @@
    "ext_color": "Opulent Blue Metallic",
    "int_color": "Black, Inteluxe Seats With Perforated Inserts And Piping",
    "vin": "1GYC3NML8VZ707110",
-   "new_arrival": true,
    "price": 83995
   },
   {
@@ -1905,24 +1830,19 @@
    "price": 62919
   },
   {
-   "stock": "C15182",
+   "stock": "C14847",
    "year": 2026,
    "make": "Cadillac",
    "model": "XT5",
-   "trim": "Luxury",
+   "trim": "Premium Luxury",
    "condition": "New",
    "body": "SUV",
-   "photos": [
-    "photos/C15182/site-01.jpg",
-    "photos/C15182/site-02.jpg",
-    "photos/C15182/site-03.jpg",
-    "photos/C15182/site-04.jpg",
-    "photos/C15182/site-05.jpg"
-   ],
+   "photos": [],
    "ext_color": "Crystal White Tricoat",
-   "int_color": "Jet Black, Inteluxe Seats",
-   "vin": "1GYKNBR48TZ122188",
-   "price": 48945
+   "int_color": "Cirrus, Leather Seating Surfaces With Mini-Perforated Inserts",
+   "vin": "1GYKNDRS8TZ125764",
+   "new_arrival": true,
+   "price": 62120
   },
   {
    "stock": "C15219",
@@ -1943,26 +1863,6 @@
    "int_color": "Jet Black, Inteluxe Seats",
    "vin": "1GYKNBR44TZ122365",
    "price": 48345
-  },
-  {
-   "stock": "C15231",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "XT5",
-   "trim": "Premium Luxury",
-   "condition": "New",
-   "body": "SUV",
-   "photos": [
-    "photos/C15231/site-01.jpg",
-    "photos/C15231/site-02.jpg",
-    "photos/C15231/site-03.jpg",
-    "photos/C15231/site-04.jpg",
-    "photos/C15231/site-05.jpg"
-   ],
-   "ext_color": "Stellar Black Metallic",
-   "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
-   "vin": "1GYKNDRS6TZ123494",
-   "price": 65170
   },
   {
    "stock": "C15235",
@@ -2154,7 +2054,6 @@
    "ext_color": "Crystal White Tricoat",
    "int_color": "Jet Black, Inteluxe Seats",
    "vin": "1GYKNAR49TZ128608",
-   "new_arrival": true,
    "price": 46820
   },
   {
@@ -2169,7 +2068,6 @@
    "ext_color": "Crystal White Tricoat",
    "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
    "vin": "1GYKNDRS5TZ128606",
-   "new_arrival": true,
    "price": 61695
   },
   {
@@ -2184,7 +2082,6 @@
    "ext_color": "Stellar Black Metallic",
    "int_color": "Cirrus, Leather Seating Surfaces With Mini-Perforated Inserts",
    "vin": "1GYKNDRS4TZ129567",
-   "new_arrival": true,
    "price": 61095
   },
   {
@@ -2298,27 +2195,6 @@
    "ext_color": "Black Raven",
    "int_color": "Jet Black With Jet Black Accents, Leather Seating Surfaces",
    "vin": "1G6DU5RK0T0115017",
-   "price": 53165
-  },
-  {
-   "stock": "DC14928",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "CT5",
-   "trim": "Sport",
-   "condition": "Demo",
-   "body": "Sedan",
-   "photos": [
-    "photos/DC14928/site-01.jpg",
-    "photos/DC14928/site-02.jpg",
-    "photos/DC14928/site-03.jpg",
-    "photos/DC14928/site-04.jpg",
-    "photos/DC14928/site-05.jpg"
-   ],
-   "miles": 5800,
-   "ext_color": "Summit White",
-   "int_color": "Whisper Beige With Jet Black Accents, Leather Seating Surfaces",
-   "vin": "1G6DU5RK3T0115044",
    "price": 53165
   },
   {
@@ -2717,13 +2593,11 @@
    "year": 2026,
    "make": "Cadillac",
    "model": "Escalade",
-   "trim": "Platinum Sport",
+   "trim": "",
    "condition": "Demo",
    "body": "SUV",
    "photos": [],
-   "miles": 5600,
    "ext_color": "Vibrant White Tricoat",
-   "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
    "vin": "1GYS9GKL0TR367991",
    "price": 125180
   },
@@ -2786,9 +2660,11 @@
    "condition": "Demo",
    "body": "SUV",
    "photos": [],
+   "miles": 6200,
    "ext_color": "Black Raven",
    "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
    "vin": "1GYS9DKL8TR416983",
+   "new_arrival": true,
    "price": 137915
   },
   {
@@ -3191,7 +3067,7 @@
    "photos": [],
    "miles": 80800,
    "vin": "WA1AAAGE8MB024866",
-   "price": 20852
+   "price": 20475
   },
   {
    "stock": "C15096A",
@@ -3210,7 +3086,7 @@
    ],
    "miles": 32400,
    "vin": "WA1CWBF16PD045383",
-   "price": 62606
+   "price": 61937
   },
   {
    "stock": "B19151B",
@@ -3231,7 +3107,7 @@
    "ext_color": "Ebony Twilight Metallic",
    "int_color": "Dark Galvanized With Ebony Interior Accents, Perforated Leather-Appointed Seats",
    "vin": "5GAERBKW5NJ133719",
-   "price": 18834
+   "price": 18647
   },
   {
    "stock": "CP2028",
@@ -3252,7 +3128,7 @@
    "ext_color": "Ocean Blue Metallic",
    "int_color": "Whisper Beige Seats With Ebony Interior Accents, Leather-Appointed Seat Trim",
    "vin": "KL4AMGSL7RB151504",
-   "price": 23538
+   "price": 23338
   },
   {
    "stock": "CT2311",
@@ -3309,7 +3185,7 @@
    "ext_color": "Black Raven",
    "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
    "vin": "1G6DH5RL2T0111256",
-   "price": 45847
+   "price": 45175
   },
   {
    "stock": "C15238A",
@@ -3324,7 +3200,7 @@
    "ext_color": "Crystal White Tricoat",
    "int_color": "Maple Sugar With Jet Black Accents, Leather Seating Surfaces",
    "vin": "1G6DS5RK4S0108933",
-   "price": 38969
+   "price": 38707
   },
   {
    "stock": "DC14952A",
@@ -3345,7 +3221,7 @@
    "ext_color": "Midnight Steel Metallic",
    "int_color": "Jet Black With Jet Black Accents, Inteluxe Seats",
    "vin": "1G6DW5RK5P0130628",
-   "price": 27102
+   "price": 26809
   },
   {
    "stock": "C15364A",
@@ -3425,7 +3301,7 @@
    "ext_color": "Galactic Gray Metallic",
    "int_color": "Jet Black, Leather Seating Surfaces With Precision Perforated Inserts",
    "vin": "1GYS4BKL4NR331323",
-   "price": 47597
+   "price": 47313
   },
   {
    "stock": "CP2043",
@@ -3455,7 +3331,7 @@
    "ext_color": "Crystal White Tricoat",
    "int_color": "Jet Black, Leather Seating Surfaces",
    "vin": "1GYFZDR49LF029375",
-   "price": 18615
+   "price": 18406
   },
   {
    "stock": "C15033A",
@@ -3476,7 +3352,7 @@
    "ext_color": "Satin Steel Metallic",
    "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
    "vin": "1GYKNDRS8MZ121215",
-   "price": 20529
+   "price": 20284
   },
   {
    "stock": "CT2306A",
@@ -3509,21 +3385,6 @@
    "price": 14841
   },
   {
-   "stock": "B19205A",
-   "year": 2025,
-   "make": "Chevrolet",
-   "model": "Equinox",
-   "trim": "ACTIV",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 22000,
-   "ext_color": "Reef Blue Metallic",
-   "int_color": "Maple Sugar, Sueded Microfiber Seat Trim",
-   "vin": "3GNAXSEG2SL137360",
-   "price": 28483
-  },
-  {
    "stock": "CT2323",
    "year": 2025,
    "make": "Chevrolet",
@@ -3536,7 +3397,7 @@
    "ext_color": "Radiant Red Tintcoat",
    "int_color": "Black, Evotex Seat Trim",
    "vin": "3GNAXPEG5SL304128",
-   "price": 26796
+   "price": 26440
   },
   {
    "stock": "CX3306A",
@@ -3557,7 +3418,7 @@
    "ext_color": "Mosaic Black Metallic",
    "int_color": "Medium Ash Gray, Premium Cloth Seat Trim",
    "vin": "2GNAXHEV9L6141199",
-   "price": 9920
+   "price": 9793
   },
   {
    "stock": "CT2312",
@@ -3635,7 +3496,7 @@
    "ext_color": "Iridescent Pearl Tricoat",
    "int_color": "Jet Black, Perforated Leather Seating Surfaces 1St And 2Nd Row",
    "vin": "1GNSKGKL4PR390827",
-   "price": 47608
+   "price": 47015
   },
   {
    "stock": "CX3338",
@@ -3656,7 +3517,7 @@
    "ext_color": "Mosaic Black Metallic",
    "int_color": "Lt Jet Black/Gideon, Premium Cloth Seat Trim",
    "vin": "1GNERGKS4TJ217804",
-   "price": 32365
+   "price": 32055
   },
   {
    "stock": "CT2301A",
@@ -3707,7 +3568,7 @@
    "ext_color": "Carbonized Gray M",
    "int_color": "Black",
    "vin": "1FTFW1RJ8PFC24599",
-   "price": 82989
+   "price": 82448
   },
   {
    "stock": "B19184C",
@@ -3749,7 +3610,7 @@
    "ext_color": "Ebony Twilight Metallic",
    "int_color": "After Dark, Cloth Seat Trim",
    "vin": "1GKENKRS4SJ300438",
-   "price": 30065
+   "price": 29843
   },
   {
    "stock": "CX3333",
@@ -3770,7 +3631,7 @@
    "ext_color": "Ebony Twilight Metallic",
    "int_color": "After Dark, Cloth Seat Trim",
    "vin": "1GKENKRS2SJ260392",
-   "price": 30209
+   "price": 29972
   },
   {
    "stock": "B19392A",
@@ -3791,7 +3652,7 @@
    "ext_color": "Sterling Metallic",
    "int_color": "Jet Black With Kalahari Accents, Perforated Leather Front Seat Trim",
    "vin": "3GTUUEEL6TG257492",
-   "price": 60984
+   "price": 59805
   },
   {
    "stock": "CT2296A",
@@ -3812,7 +3673,7 @@
    "ext_color": "Onyx Black",
    "int_color": "Obsidian Rush, Full Grain Leather Front Seat Trim",
    "vin": "3GTUUFEL1PG150619",
-   "price": 40620
+   "price": 40066
   },
   {
    "stock": "C15103A",
@@ -3848,7 +3709,7 @@
    "ext_color": "Summit White",
    "int_color": "Jet Black, Forge Perforated Leather Seat Trim",
    "vin": "1GT49REY0MF222860",
-   "price": 48221
+   "price": 47668
   },
   {
    "stock": "CX3343",
@@ -3863,7 +3724,7 @@
    "ext_color": "Ebony Twilight Metallic",
    "int_color": "After Dark, Perforated Leather-Appointed Seat Trim",
    "vin": "3GKALZEG6TL431976",
-   "price": 38092
+   "price": 37582
   },
   {
    "stock": "CT2314",
@@ -3899,7 +3760,7 @@
    "ext_color": "Satin Steel Metallic",
    "int_color": "Teak/Light Shale, Perforated Leather Seating Surfaces",
    "vin": "1GKS1DKL2NR216251",
-   "price": 45545
+   "price": 45056
   },
   {
    "stock": "CX3296A",
@@ -3964,7 +3825,7 @@
    "ext_color": "Diamond Black Cry",
    "int_color": "Global Black",
    "vin": "1C4RJKEG9R8515485",
-   "price": 40853
+   "price": 40405
   },
   {
    "stock": "B18979A",
@@ -3985,28 +3846,7 @@
    "ext_color": "Everlasting Silve",
    "int_color": "Black",
    "vin": "5XYP5DHC6MG105793",
-   "price": 20619
-  },
-  {
-   "stock": "C15074A",
-   "year": 2025,
-   "make": "Lexus",
-   "model": "GX",
-   "trim": "GX 550 Luxury",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [
-    "photos/C15074A/site-01.jpg",
-    "photos/C15074A/site-02.jpg",
-    "photos/C15074A/site-03.jpg",
-    "photos/C15074A/site-04.jpg",
-    "photos/C15074A/site-05.jpg"
-   ],
-   "miles": 9400,
-   "ext_color": "Nori Green Pearl",
-   "int_color": "Dapple Gray",
-   "vin": "JTJVBCDX1S5043158",
-   "price": 80740
+   "price": 20413
   },
   {
    "stock": "B19528A",
@@ -4022,27 +3862,6 @@
    "int_color": "Black",
    "vin": "JTJVBCDX8R5035388",
    "price": 78255
-  },
-  {
-   "stock": "C15153A",
-   "year": 2024,
-   "make": "Lexus",
-   "model": "GX",
-   "trim": "GX 550 Luxury",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [
-    "photos/C15153A/site-01.jpg",
-    "photos/C15153A/site-02.jpg",
-    "photos/C15153A/site-03.jpg",
-    "photos/C15153A/site-04.jpg",
-    "photos/C15153A/site-05.jpg"
-   ],
-   "miles": 31300,
-   "ext_color": "Eminent White Pea",
-   "int_color": "Black",
-   "vin": "JTJVBCDX1R5031098",
-   "price": 77493
   },
   {
    "stock": "C15216B",
@@ -4117,7 +3936,7 @@
    "ext_color": "Diamond Black Cry",
    "int_color": "Black",
    "vin": "1C6SRFLT2KN549476",
-   "price": 26836
+   "price": 26444
   },
   {
    "stock": "B19450A",
@@ -4132,7 +3951,7 @@
    "ext_color": "Delmonico Red Pea",
    "int_color": "Light Mountain Brown/Mountain",
    "vin": "3C6UR5GL2PG606403",
-   "price": 51605
+   "price": 51153
   },
   {
    "stock": "C15349A",
@@ -4165,5 +3984,5 @@
    "price": 71853
   }
  ],
- "prices_checked_at": "2026-12-18T14:23:00Z"
+ "prices_checked_at": "2026-12-19T13:56:11Z"
 }
