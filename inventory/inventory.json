@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19",
- "source_rows": 223,
- "kept": 222,
+ "updated": "2026-12-20",
+ "source_rows": 256,
+ "kept": 255,
  "cars": [
   {
    "stock": "C14884",
@@ -775,24 +775,24 @@
    "price": 168234
   },
   {
-   "stock": "C15162",
+   "stock": "C15148",
    "year": 2026,
    "make": "Cadillac",
    "model": "Escalade",
-   "trim": "Platinum Sport",
+   "trim": "Platinum Luxury",
    "condition": "New",
    "body": "SUV",
    "photos": [
-    "photos/C15162/site-01.jpg",
-    "photos/C15162/site-02.jpg",
-    "photos/C15162/site-03.jpg",
-    "photos/C15162/site-04.jpg",
-    "photos/C15162/site-05.jpg"
+    "photos/C15148/site-01.jpg",
+    "photos/C15148/site-02.jpg",
+    "photos/C15148/site-03.jpg",
+    "photos/C15148/site-04.jpg",
+    "photos/C15148/site-05.jpg"
    ],
-   "ext_color": "Deep Sea Metallic",
-   "int_color": "Sheer Gray With Jet Black Accents, Full Semi-Aniline Leather Seats With Faceted Quilting",
-   "vin": "1GYS9GKL3TR454154",
-   "price": 131085
+   "ext_color": "Black Raven",
+   "int_color": "Whisper Beige With Gideon Accents, Full Semi-Aniline Leather Seats With Mini-Chevron Perforated Inserts",
+   "vin": "1GYS9DKLXTR455851",
+   "price": 130065
   },
   {
    "stock": "C15242",
@@ -2593,11 +2593,13 @@
    "year": 2026,
    "make": "Cadillac",
    "model": "Escalade",
-   "trim": "",
+   "trim": "Platinum Sport",
    "condition": "Demo",
    "body": "SUV",
    "photos": [],
+   "miles": 5600,
    "ext_color": "Vibrant White Tricoat",
+   "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
    "vin": "1GYS9GKL0TR367991",
    "price": 125180
   },
@@ -2635,21 +2637,6 @@
    "int_color": "Renaissance Red With Jet Black Accents, Leather Seating Surfaces With Faceted Quilting",
    "vin": "1GYS9FKL0TR407688",
    "price": 116480
-  },
-  {
-   "stock": "DC15063",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Sport",
-   "condition": "Demo",
-   "body": "SUV",
-   "photos": [],
-   "miles": 6300,
-   "ext_color": "Aegean Stone",
-   "int_color": "Jet Black, Leather Seating Surfaces With Precision Perforated Inserts",
-   "vin": "1GYS9FKL5TR411025",
-   "price": 104880
   },
   {
    "stock": "DC15075",
@@ -3029,20 +3016,6 @@
    "price": 64970
   },
   {
-   "stock": "DC15236",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "XT5",
-   "trim": "Sport",
-   "condition": "Demo",
-   "body": "SUV",
-   "photos": [],
-   "ext_color": "Crystal White Tricoat",
-   "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
-   "vin": "1GYKNHRS2TZ123192",
-   "price": 67815
-  },
-  {
    "stock": "DC15351",
    "year": 2026,
    "make": "Cadillac",
@@ -3070,6 +3043,19 @@
    "price": 20475
   },
   {
+   "stock": "C15135A",
+   "year": 2017,
+   "make": "Audi",
+   "model": "Q7",
+   "trim": "Premium",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 96800,
+   "vin": "WA1AAAF70HD028259",
+   "price": 13744
+  },
+  {
    "stock": "C15096A",
    "year": 2023,
    "make": "Audi",
@@ -3087,6 +3073,21 @@
    "miles": 32400,
    "vin": "WA1CWBF16PD045383",
    "price": 61937
+  },
+  {
+   "stock": "C15098A",
+   "year": 2026,
+   "make": "BMW",
+   "model": "X6",
+   "trim": "M60i",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 10100,
+   "ext_color": "Skyscraper Grey M",
+   "int_color": "Silverstone",
+   "vin": "5UX43EX09T9232025",
+   "new_arrival": true
   },
   {
    "stock": "B19151B",
@@ -3108,6 +3109,21 @@
    "int_color": "Dark Galvanized With Ebony Interior Accents, Perforated Leather-Appointed Seats",
    "vin": "5GAERBKW5NJ133719",
    "price": 18647
+  },
+  {
+   "stock": "CT2329A",
+   "year": 2019,
+   "make": "Buick",
+   "model": "Enclave",
+   "trim": "Essence",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 88400,
+   "ext_color": "Summit White",
+   "int_color": "Shale, Perforated Leather-Appointed Seats",
+   "vin": "5GAEVAKWXKJ275114",
+   "price": 17162
   },
   {
    "stock": "CP2028",
@@ -3165,6 +3181,20 @@
    "int_color": "Ebony With Ebony Interior Accents, Cloth With Leatherette Seat Trim",
    "vin": "KL4MMESL6PB116676",
    "price": 20020
+  },
+  {
+   "stock": "DB18576A",
+   "year": 2021,
+   "make": "Buick",
+   "model": "Encore GX",
+   "trim": "Select",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 55700,
+   "ext_color": "Summit White",
+   "int_color": "Ebony With Ebony Interior Accents, Cloth With Leatherette Seat Trim",
+   "vin": "KL4MMESL3MB100155"
   },
   {
    "stock": "CX3337",
@@ -3304,6 +3334,65 @@
    "price": 47313
   },
   {
+   "stock": "CP2044",
+   "year": 2021,
+   "make": "Cadillac",
+   "model": "Escalade",
+   "trim": "Premium Luxury Platinum",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 47800,
+   "ext_color": "Black Raven",
+   "int_color": "Whisper Beige With Gideon Accents, Full Leather Seats With Semi-Aniline Leather Seating Surfaces With Mini-Chevron Perforated Inserts",
+   "vin": "1GYS4DKL8MR199449",
+   "price": 59244
+  },
+  {
+   "stock": "C14987A",
+   "year": 2022,
+   "make": "Cadillac",
+   "model": "Escalade ESV",
+   "trim": "Sport Platinum",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 54500,
+   "ext_color": "Sandstone Metallic",
+   "int_color": "Whisper Beige With Gideon Accents, Full Leather Seats With Semi-Aniline Leather Seating Surfaces With Mini-Chevron Perforated Inserts",
+   "vin": "1GYS4RKL7NR357424",
+   "new_arrival": true
+  },
+  {
+   "stock": "C15308H",
+   "year": 2017,
+   "make": "Cadillac",
+   "model": "Escalade ESV",
+   "trim": "Platinum",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 173300,
+   "ext_color": "Crystal White Tricoat",
+   "int_color": "Jet Black With Jet Black Accents, Semi-Aniline Leather Seating Surfaces",
+   "vin": "1GYS4KKJ7HR289233",
+   "new_arrival": true
+  },
+  {
+   "stock": "B19222B",
+   "year": 2010,
+   "make": "Cadillac",
+   "model": "Escalade ESV",
+   "trim": "Premium",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 202000,
+   "ext_color": "White Diamond Tricoat",
+   "vin": "1GYUKJEF0AR134108",
+   "new_arrival": true
+  },
+  {
    "stock": "CP2043",
    "year": 2024,
    "make": "Cadillac",
@@ -3319,6 +3408,66 @@
    "price": 42605
   },
   {
+   "stock": "CX3347",
+   "year": 2024,
+   "make": "Cadillac",
+   "model": "LYRIQ",
+   "trim": "Sport 1",
+   "condition": "Pre-owned",
+   "body": "EV",
+   "photos": [],
+   "miles": 45700,
+   "ext_color": "Stellar Black Metallic",
+   "int_color": "Sky Cool Gray With Santorini Blue Accents, Inteluxe Seat Trim With Perforated Inserts",
+   "vin": "1GYKPTRL2RZ108898",
+   "price": 39166
+  },
+  {
+   "stock": "CP2042",
+   "year": 2025,
+   "make": "Cadillac",
+   "model": "XT4",
+   "trim": "Premium Luxury",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 7400,
+   "ext_color": "Crystal White Tricoat",
+   "int_color": "Oxford Stone/Jet Black, Leather Seating Surfaces",
+   "vin": "1GYFZDR49SF133265",
+   "price": 41876
+  },
+  {
+   "stock": "DC14930A",
+   "year": 2024,
+   "make": "Cadillac",
+   "model": "XT4",
+   "trim": "Premium Luxury",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 28400,
+   "ext_color": "Crystal White Tricoat",
+   "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
+   "vin": "1GYFZDR47RF114224",
+   "price": 32144
+  },
+  {
+   "stock": "CP2015",
+   "year": 2023,
+   "make": "Cadillac",
+   "model": "XT4",
+   "trim": "AWD Sport",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 83000,
+   "ext_color": "Stellar Black Metallic",
+   "int_color": "Light Wheat/Jet Black With Red Accents, Leather Seating Surfaces With Mini-Perforated Inserts",
+   "vin": "1GYFZFR45PF105336",
+   "price": 23078
+  },
+  {
    "stock": "CT2298A",
    "year": 2020,
    "make": "Cadillac",
@@ -3332,6 +3481,81 @@
    "int_color": "Jet Black, Leather Seating Surfaces",
    "vin": "1GYFZDR49LF029375",
    "price": 18406
+  },
+  {
+   "stock": "CT2330A",
+   "year": 2019,
+   "make": "Cadillac",
+   "model": "XT4",
+   "trim": "FWD Sport",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 102100,
+   "ext_color": "Stellar Black Metallic",
+   "int_color": "Jet Black With Cinnamon Accents, Leather Seating Surfaces With Mini-Perforated Inserts",
+   "vin": "1GYFZER47KF209104",
+   "new_arrival": true,
+   "price": 18774
+  },
+  {
+   "stock": "CX3352",
+   "year": 2026,
+   "make": "Cadillac",
+   "model": "XT5",
+   "trim": "Premium Luxury",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 9100,
+   "ext_color": "Stellar Black Metallic",
+   "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
+   "vin": "1GYKNDRS4TZ110629"
+  },
+  {
+   "stock": "CP2047",
+   "year": 2025,
+   "make": "Cadillac",
+   "model": "XT5",
+   "trim": "Premium Luxury",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 36900,
+   "ext_color": "Radiant Red Tintcoat",
+   "int_color": "Cirrus, Leather Seating Surfaces With Mini-Perforated Inserts",
+   "vin": "1GYKNDRS8SZ106890",
+   "price": 42144
+  },
+  {
+   "stock": "CX3350",
+   "year": 2025,
+   "make": "Cadillac",
+   "model": "XT5",
+   "trim": "Premium Luxury",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 12700,
+   "ext_color": "Crystal White Tricoat",
+   "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
+   "vin": "1GYKNDRS8SZ155345",
+   "price": 45085
+  },
+  {
+   "stock": "CX3351",
+   "year": 2025,
+   "make": "Cadillac",
+   "model": "XT5",
+   "trim": "Premium Luxury",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 15700,
+   "ext_color": "Stellar Black Metallic",
+   "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
+   "vin": "1GYKNDRS1SZ155817",
+   "price": 44920
   },
   {
    "stock": "C15033A",
@@ -3370,21 +3594,6 @@
    "price": 22891
   },
   {
-   "stock": "C15347G",
-   "year": 2014,
-   "make": "Cadillac",
-   "model": "XTS",
-   "trim": "Premium",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 79500,
-   "ext_color": "Silver Coast Metallic",
-   "int_color": "Shale/Cocoa, Soleil Keisel Leather Seating Surfaces Mini-Perforation",
-   "vin": "2G61P5S38E9134503",
-   "price": 14841
-  },
-  {
    "stock": "CT2323",
    "year": 2025,
    "make": "Chevrolet",
@@ -3419,6 +3628,20 @@
    "int_color": "Medium Ash Gray, Premium Cloth Seat Trim",
    "vin": "2GNAXHEV9L6141199",
    "price": 9793
+  },
+  {
+   "stock": "B19440B",
+   "year": 2015,
+   "make": "Chevrolet",
+   "model": "Equinox",
+   "trim": "LT",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 139100,
+   "ext_color": "Silver Ice Metallic",
+   "int_color": "Jet Black, Premium Cloth",
+   "vin": "2GNALBEK0F1148834"
   },
   {
    "stock": "CT2312",
@@ -3499,6 +3722,20 @@
    "price": 47015
   },
   {
+   "stock": "CP2039A",
+   "year": 2021,
+   "make": "Chevrolet",
+   "model": "Tahoe",
+   "trim": "High Country",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 108100,
+   "ext_color": "Black",
+   "int_color": "Jet Black, Perforated Leather Seating Surfaces 1St And 2Nd Row",
+   "vin": "1GNSKTKL1MR356073"
+  },
+  {
    "stock": "CX3338",
    "year": 2026,
    "make": "Chevrolet",
@@ -3520,6 +3757,52 @@
    "price": 32055
   },
   {
+   "stock": "C15182A",
+   "year": 2022,
+   "make": "Ford",
+   "model": "Bronco",
+   "trim": "Base",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 83800,
+   "ext_color": "Shadow Black",
+   "int_color": "Dark Space Gray W/Black Onyx",
+   "vin": "1FMEE5DP1NLA93012",
+   "new_arrival": true
+  },
+  {
+   "stock": "CT2328A",
+   "year": 2022,
+   "make": "Ford",
+   "model": "Bronco",
+   "trim": "Base",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 54100,
+   "ext_color": "Carbonized Gray Metallic",
+   "int_color": "Black Onyx",
+   "vin": "1FMEE5DP2NLA87879",
+   "new_arrival": true,
+   "price": 36514
+  },
+  {
+   "stock": "CT2326A",
+   "year": 2021,
+   "make": "Ford",
+   "model": "Bronco",
+   "trim": "First Edition",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 54500,
+   "ext_color": "Lightning Blue Metallic",
+   "int_color": "Black Onyx",
+   "vin": "1FMEE5EPXMLA41309",
+   "price": 40474
+  },
+  {
    "stock": "CT2301A",
    "year": 2022,
    "make": "Ford",
@@ -3533,6 +3816,20 @@
    "int_color": "Ebony",
    "vin": "1FMCU9H66NUA70564",
    "price": 16819
+  },
+  {
+   "stock": "C15243B",
+   "year": 2022,
+   "make": "Ford",
+   "model": "Explorer",
+   "trim": "ST",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 77100,
+   "ext_color": "Carbonized Gray M",
+   "int_color": "Ebony",
+   "vin": "1FM5K8GCXNGB52473"
   },
   {
    "stock": "C15097A",
@@ -3676,27 +3973,6 @@
    "price": 40066
   },
   {
-   "stock": "C15103A",
-   "year": 2018,
-   "make": "GMC",
-   "model": "Sierra 1500",
-   "trim": "Denali",
-   "condition": "Pre-owned",
-   "body": "Truck",
-   "photos": [
-    "photos/C15103A/site-01.jpg",
-    "photos/C15103A/site-02.jpg",
-    "photos/C15103A/site-03.jpg",
-    "photos/C15103A/site-04.jpg",
-    "photos/C15103A/site-05.jpg"
-   ],
-   "miles": 97700,
-   "ext_color": "White Frost Tricoat",
-   "int_color": "Jet Black, Perforated Leather-Appointed Front Seat Trim",
-   "vin": "3GTU2PEJ5JG615906",
-   "price": 28344
-  },
-  {
    "stock": "B19200A",
    "year": 2021,
    "make": "GMC",
@@ -3712,6 +3988,21 @@
    "price": 47668
   },
   {
+   "stock": "CP2026",
+   "year": 2015,
+   "make": "GMC",
+   "model": "Sierra 2500 HD",
+   "trim": "Denali",
+   "condition": "Pre-owned",
+   "body": "Truck",
+   "photos": [],
+   "miles": 139700,
+   "ext_color": "Onyx Black",
+   "int_color": "Jet Black, Perforated Leather-Appointed Seat Trim",
+   "vin": "1GT120E81FF657909",
+   "price": 28657
+  },
+  {
    "stock": "CX3343",
    "year": 2026,
    "make": "GMC",
@@ -3725,6 +4016,82 @@
    "int_color": "After Dark, Perforated Leather-Appointed Seat Trim",
    "vin": "3GKALZEG6TL431976",
    "price": 37582
+  },
+  {
+   "stock": "B19272A",
+   "year": 2024,
+   "make": "GMC",
+   "model": "Terrain",
+   "trim": "SLE",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 17000,
+   "ext_color": "Sterling Metallic",
+   "int_color": "Jet Black, Premium Cloth Seat Trim",
+   "vin": "3GKALMEG4RL387813",
+   "price": 20774
+  },
+  {
+   "stock": "CX3349",
+   "year": 2026,
+   "make": "GMC",
+   "model": "Yukon",
+   "trim": "Elevation",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 13000,
+   "ext_color": "Onyx Black",
+   "int_color": "Jet Black, Coretec/Perforated Leather-Appointed Seating",
+   "vin": "1GKS2BKD4TR353716",
+   "price": 70167
+  },
+  {
+   "stock": "C14840A",
+   "year": 2024,
+   "make": "GMC",
+   "model": "Yukon",
+   "trim": "Denali",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 42400,
+   "ext_color": "White Frost Tricoat",
+   "int_color": "Light Shale Perforated Leather Seating Surfaces With Teak Interior Decor",
+   "vin": "1GKS2DKL4RR194045",
+   "new_arrival": true
+  },
+  {
+   "stock": "C15104A",
+   "year": 2024,
+   "make": "GMC",
+   "model": "Yukon",
+   "trim": "Denali Ultimate",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 52800,
+   "ext_color": "Volcanic Red Tintcoat",
+   "int_color": "Alpine Umber, Full Grain Leather Seating Surfaces",
+   "vin": "1GKS2EKL3RR393724",
+   "new_arrival": true
+  },
+  {
+   "stock": "C15260A",
+   "year": 2024,
+   "make": "GMC",
+   "model": "Yukon",
+   "trim": "SLT",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 30900,
+   "ext_color": "Onyx Black",
+   "int_color": "Jet Black, Perforated Leather-Appointed Seating",
+   "vin": "1GKS2BKT5RR413938",
+   "new_arrival": true,
+   "price": 60161
   },
   {
    "stock": "CT2314",
@@ -3778,21 +4145,6 @@
    "price": 63864
   },
   {
-   "stock": "C15347A",
-   "year": 2018,
-   "make": "GMC",
-   "model": "Yukon XL",
-   "trim": "Denali",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 50300,
-   "ext_color": "Crimson Red Tintcoat",
-   "int_color": "Cocoa/Shale, Perforated Leather-Appointed Seat Trim",
-   "vin": "1GKS1HKJXJR186612",
-   "price": 35576
-  },
-  {
    "stock": "B19527A",
    "year": 2022,
    "make": "Honda",
@@ -3805,6 +4157,48 @@
    "ext_color": "Red",
    "vin": "2HKRW2H85NH641652",
    "price": 29910
+  },
+  {
+   "stock": "B19411A",
+   "year": 2020,
+   "make": "Honda",
+   "model": "Passport",
+   "trim": "Sport",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 124300,
+   "vin": "5FNYF7H20LB004183"
+  },
+  {
+   "stock": "DC15039A",
+   "year": 2018,
+   "make": "Jeep",
+   "model": "Compass",
+   "trim": "Latitude",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 87000,
+   "ext_color": "Jazz Blue Pearlco",
+   "int_color": "Black",
+   "vin": "3C4NJDBB3JT168244",
+   "price": 14415
+  },
+  {
+   "stock": "DC15236A",
+   "year": 2020,
+   "make": "Jeep",
+   "model": "Grand Cherokee",
+   "trim": "Limited X",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 94700,
+   "ext_color": "Bright White Clearcoat",
+   "int_color": "Black",
+   "vin": "1C4RJFBG5LC233800",
+   "new_arrival": true
   },
   {
    "stock": "C15204A",
@@ -3826,6 +4220,53 @@
    "int_color": "Global Black",
    "vin": "1C4RJKEG9R8515485",
    "price": 40405
+  },
+  {
+   "stock": "C15308B",
+   "year": 2024,
+   "make": "Jeep",
+   "model": "Wagoneer L",
+   "trim": "Series II",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 41100,
+   "ext_color": "Silver Zynith",
+   "int_color": "Global Black",
+   "vin": "1C4SJSBP7RS145453",
+   "new_arrival": true,
+   "price": 35188
+  },
+  {
+   "stock": "C15323A",
+   "year": 2026,
+   "make": "Jeep",
+   "model": "Wrangler",
+   "trim": "Rubicon X",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 300,
+   "ext_color": "Black Clearcoat",
+   "int_color": "Black",
+   "vin": "1C4RJXFGXTW293246",
+   "new_arrival": true
+  },
+  {
+   "stock": "CX3341A",
+   "year": 2023,
+   "make": "Kia",
+   "model": "Sorento",
+   "trim": "SX",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 41400,
+   "ext_color": "Gravity Grey",
+   "int_color": "Black",
+   "vin": "5XYRK4LF1PG246052",
+   "new_arrival": true,
+   "price": 27161
   },
   {
    "stock": "B18979A",
@@ -3864,6 +4305,22 @@
    "price": 78255
   },
   {
+   "stock": "CX3346A",
+   "year": 2013,
+   "make": "Lincoln",
+   "model": "MKS",
+   "trim": "4DR SDN 3.7L AWD",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 128100,
+   "ext_color": "Tuxedo Black Metallic",
+   "int_color": "Charcoal Black",
+   "vin": "1LNHL9EK0DG614192",
+   "new_arrival": true,
+   "price": 7947
+  },
+  {
    "stock": "C15216B",
    "year": 2024,
    "make": "Lincoln",
@@ -3892,6 +4349,20 @@
    "int_color": "Black Onyx W/Brandy Stitch",
    "vin": "5LMJJ2TG8TEL09995",
    "price": 101212
+  },
+  {
+   "stock": "C15155B",
+   "year": 2018,
+   "make": "Mercedes-Benz",
+   "model": "GLS",
+   "trim": "GLS 450",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 96500,
+   "vin": "4JGDF6EE1JB026745",
+   "new_arrival": true,
+   "price": 18606
   },
   {
    "stock": "CT2294A",
@@ -3954,6 +4425,22 @@
    "price": 51153
   },
   {
+   "stock": "CT2286A",
+   "year": 2016,
+   "make": "Subaru",
+   "model": "Forester",
+   "trim": "2.5i Premium",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 181200,
+   "ext_color": "Dark Gray Metallic",
+   "int_color": "Gray",
+   "vin": "JF2SJAGC4GH534613",
+   "new_arrival": true,
+   "price": 10615
+  },
+  {
    "stock": "C15349A",
    "year": 2013,
    "make": "Toyota",
@@ -3984,5 +4471,5 @@
    "price": 71853
   }
  ],
- "prices_checked_at": "2026-12-19T14:23:00Z"
+ "prices_checked_at": "2026-12-20T13:59:33Z"
 }
