@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23",
- "source_rows": 258,
- "kept": 256,
+ "updated": "2026-12-24",
+ "source_rows": 250,
+ "kept": 248,
  "cars": [
   {
    "stock": "C14884",
@@ -386,21 +386,6 @@
    "vin": "1G6D35R64T0811661",
    "new_arrival": true,
    "price": 114900
-  },
-  {
-   "stock": "C15375",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "CT5-V",
-   "trim": "V-Series Blackwing",
-   "condition": "New",
-   "body": "SUV",
-   "photos": [],
-   "ext_color": "Argent Silver Metallic",
-   "int_color": "Jet Black With Jet Black Accents, Leather Seating Surfaces",
-   "vin": "1G6D35R64T0811675",
-   "new_arrival": true,
-   "price": 121630
   },
   {
    "stock": "C14843",
@@ -1091,20 +1076,6 @@
    "price": 116880
   },
   {
-   "stock": "C15365",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "ESCALADE IQ",
-   "trim": "Sport",
-   "condition": "New",
-   "body": "EV",
-   "photos": [],
-   "ext_color": "Vibrant White Tricoat",
-   "int_color": "Sheer Gray With Dark Medium Cinder Accents, Inteluxe Seats With Fjord (Chevron) Quilting Pattern",
-   "vin": "1GYTEEKL7TU110053",
-   "price": 136945
-  },
-  {
    "stock": "C15290",
    "year": 2026,
    "make": "Cadillac",
@@ -1741,46 +1712,6 @@
    "int_color": "Autumn Canyon, Inteluxe Seats With Perforated Inserts And Embroidered Embellishments Seat Trim",
    "vin": "3GYK3GM46VS111149",
    "price": 61250
-  },
-  {
-   "stock": "C15264",
-   "year": 2027,
-   "make": "Cadillac",
-   "model": "VISTIQ",
-   "trim": "Luxury",
-   "condition": "New",
-   "body": "EV",
-   "photos": [
-    "photos/C15264/site-01.jpg",
-    "photos/C15264/site-02.jpg",
-    "photos/C15264/site-03.jpg",
-    "photos/C15264/site-04.jpg",
-    "photos/C15264/site-05.jpg"
-   ],
-   "ext_color": "Argent Silver Metallic",
-   "int_color": "Sheer Gray, Inteluxe Seats With Perforated Inserts And Piping",
-   "vin": "1GYC3KML7VZ705234",
-   "price": 79495
-  },
-  {
-   "stock": "C15267",
-   "year": 2027,
-   "make": "Cadillac",
-   "model": "VISTIQ",
-   "trim": "Luxury",
-   "condition": "New",
-   "body": "EV",
-   "photos": [
-    "photos/C15267/site-01.jpg",
-    "photos/C15267/site-02.jpg",
-    "photos/C15267/site-03.jpg",
-    "photos/C15267/site-04.jpg",
-    "photos/C15267/site-05.jpg"
-   ],
-   "ext_color": "Stellar Black Metallic",
-   "int_color": "Black, Inteluxe Seats With Perforated Inserts And Piping",
-   "vin": "1GYC3KML5VZ704972",
-   "price": 81450
   },
   {
    "stock": "C15318",
@@ -3289,6 +3220,21 @@
    "price": 26464
   },
   {
+   "stock": "C15375A",
+   "year": 2023,
+   "make": "Cadillac",
+   "model": "CT5-V",
+   "trim": "Blackwing",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 6400,
+   "ext_color": "Argent Silver Metallic",
+   "int_color": "Jet Black With Jet Black Accents, Leather Seating Surfaces",
+   "vin": "1G6DY5R68P0810360",
+   "new_arrival": true
+  },
+  {
    "stock": "C15364A",
    "year": 2016,
    "make": "Cadillac",
@@ -3384,21 +3330,6 @@
    "price": 46168
   },
   {
-   "stock": "CP2044",
-   "year": 2021,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Premium Luxury Platinum",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 47800,
-   "ext_color": "Black Raven",
-   "int_color": "Whisper Beige With Gideon Accents, Full Leather Seats With Semi-Aniline Leather Seating Surfaces With Mini-Chevron Perforated Inserts",
-   "vin": "1GYS4DKL8MR199449",
-   "price": 57910
-  },
-  {
    "stock": "C14987A",
    "year": 2022,
    "make": "Cadillac",
@@ -3425,11 +3356,10 @@
    "miles": 173300,
    "ext_color": "Crystal White Tricoat",
    "int_color": "Jet Black With Jet Black Accents, Semi-Aniline Leather Seating Surfaces",
-   "vin": "1GYS4KKJ7HR289233",
-   "new_arrival": true
+   "vin": "1GYS4KKJ7HR289233"
   },
   {
-   "stock": "B19222B",
+   "stock": "CT2334A",
    "year": 2010,
    "make": "Cadillac",
    "model": "Escalade ESV",
@@ -3626,20 +3556,6 @@
    "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
    "vin": "1GYKNDRS8MZ121215",
    "price": 20103
-  },
-  {
-   "stock": "CP2051",
-   "year": 2024,
-   "make": "Cadillac",
-   "model": "XT6",
-   "trim": "Premium Luxury",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 21100,
-   "ext_color": "Argent Silver Metallic",
-   "int_color": "Jet Black, Leather Seating Surfaces With Mini-Perforated Inserts",
-   "vin": "1GYKPDRS8RZ722450"
   },
   {
    "stock": "CT2306A",
@@ -3909,27 +3825,6 @@
    "price": 57425
   },
   {
-   "stock": "CT2297A",
-   "year": 2023,
-   "make": "Ford",
-   "model": "F-150",
-   "trim": "Raptor",
-   "condition": "Pre-owned",
-   "body": "Truck",
-   "photos": [
-    "photos/CT2297A/site-01.jpg",
-    "photos/CT2297A/site-02.jpg",
-    "photos/CT2297A/site-03.jpg",
-    "photos/CT2297A/site-04.jpg",
-    "photos/CT2297A/site-05.jpg"
-   ],
-   "miles": 56700,
-   "ext_color": "Carbonized Gray M",
-   "int_color": "Black",
-   "vin": "1FTFW1RJ8PFC24599",
-   "price": 81609
-  },
-  {
    "stock": "CT2277",
    "year": 2025,
    "make": "GMC",
@@ -4012,27 +3907,6 @@
    "int_color": "Obsidian Rush, Full Grain Leather Front Seat Trim",
    "vin": "3GTUUFEL1PG150619",
    "price": 39799
-  },
-  {
-   "stock": "C15103A",
-   "year": 2018,
-   "make": "GMC",
-   "model": "Sierra 1500",
-   "trim": "Denali",
-   "condition": "Pre-owned",
-   "body": "Truck",
-   "photos": [
-    "photos/C15103A/site-01.jpg",
-    "photos/C15103A/site-02.jpg",
-    "photos/C15103A/site-03.jpg",
-    "photos/C15103A/site-04.jpg",
-    "photos/C15103A/site-05.jpg"
-   ],
-   "miles": 97700,
-   "ext_color": "White Frost Tricoat",
-   "int_color": "Jet Black, Perforated Leather-Appointed Front Seat Trim",
-   "vin": "3GTU2PEJ5JG615906",
-   "price": 27619
   },
   {
    "stock": "B19200A",
@@ -4168,21 +4042,6 @@
    "int_color": "Jet Black, Perforated Leather-Appointed Seating",
    "vin": "1GKS2BKT5RR413938",
    "price": 60161
-  },
-  {
-   "stock": "CT2314",
-   "year": 2024,
-   "make": "GMC",
-   "model": "Yukon",
-   "trim": "Denali",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 68100,
-   "ext_color": "Onyx Black",
-   "int_color": "Jet Black Perforated Leather Seating Surfaces With Jet Black Interior Decor",
-   "vin": "1GKS2DKLXRR347558",
-   "price": 55351
   },
   {
    "stock": "CP2017A",
@@ -4325,7 +4184,6 @@
    "ext_color": "Gravity Grey",
    "int_color": "Black",
    "vin": "5XYRK4LF1PG246052",
-   "new_arrival": true,
    "price": 27161
   },
   {
@@ -4333,7 +4191,7 @@
    "year": 2021,
    "make": "Kia",
    "model": "Telluride",
-   "trim": "",
+   "trim": "SX",
    "condition": "Pre-owned",
    "body": "SUV",
    "photos": [
@@ -4343,7 +4201,9 @@
     "photos/B18979A/site-04.jpg",
     "photos/B18979A/site-05.jpg"
    ],
+   "miles": 114600,
    "ext_color": "Everlasting Silve",
+   "int_color": "Black",
    "vin": "5XYP5DHC6MG105793",
    "price": 20051
   },
@@ -4484,5 +4344,5 @@
    "price": 70958
   }
  ],
- "prices_checked_at": "2026-12-23T14:23:00Z"
+ "prices_checked_at": "2026-12-24T14:03:10Z"
 }
