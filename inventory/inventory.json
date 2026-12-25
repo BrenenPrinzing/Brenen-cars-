@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24",
- "source_rows": 250,
- "kept": 248,
+ "updated": "2026-12-25",
+ "source_rows": 248,
+ "kept": 246,
  "cars": [
   {
    "stock": "C14884",
@@ -596,26 +596,6 @@
    "price": 138895
   },
   {
-   "stock": "C14829",
-   "year": 2026,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "Platinum Sport",
-   "condition": "New",
-   "body": "SUV",
-   "photos": [
-    "photos/C14829/site-01.jpg",
-    "photos/C14829/site-02.jpg",
-    "photos/C14829/site-03.jpg",
-    "photos/C14829/site-04.jpg",
-    "photos/C14829/site-05.jpg"
-   ],
-   "ext_color": "Black Raven",
-   "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
-   "vin": "1GYS9GKL4TR472176",
-   "price": 130155
-  },
-  {
    "stock": "C15090",
    "year": 2026,
    "make": "Cadillac",
@@ -654,6 +634,26 @@
    "int_color": "Jet Black, Leather Seating Surfaces With Precision Perforated Inserts",
    "vin": "1GYS9FKL0TR396157",
    "price": 109280
+  },
+  {
+   "stock": "C15097",
+   "year": 2026,
+   "make": "Cadillac",
+   "model": "Escalade",
+   "trim": "Platinum Sport",
+   "condition": "New",
+   "body": "SUV",
+   "photos": [
+    "photos/C15097/site-01.jpg",
+    "photos/C15097/site-02.jpg",
+    "photos/C15097/site-03.jpg",
+    "photos/C15097/site-04.jpg",
+    "photos/C15097/site-05.jpg"
+   ],
+   "ext_color": "Black Raven",
+   "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
+   "vin": "1GYS9GKL8TR446759",
+   "price": 130360
   },
   {
    "stock": "C15100",
@@ -2629,7 +2629,6 @@
    "ext_color": "Black Raven",
    "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
    "vin": "1GYS9DKL8TR416983",
-   "new_arrival": true,
    "price": 137915
   },
   {
@@ -3232,7 +3231,8 @@
    "ext_color": "Argent Silver Metallic",
    "int_color": "Jet Black With Jet Black Accents, Leather Seating Surfaces",
    "vin": "1G6DY5R68P0810360",
-   "new_arrival": true
+   "new_arrival": true,
+   "price": 91607
   },
   {
    "stock": "C15364A",
@@ -3263,36 +3263,6 @@
    "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
    "vin": "1GYS9HK99TR175768",
    "price": 160757
-  },
-  {
-   "stock": "C15097G",
-   "year": 2023,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "4WD Sport Platinum",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 90300,
-   "ext_color": "Crystal White Tricoat",
-   "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
-   "vin": "1GYS4GKL3PR122333",
-   "price": 54975
-  },
-  {
-   "stock": "CP2050",
-   "year": 2023,
-   "make": "Cadillac",
-   "model": "Escalade",
-   "trim": "4WD Sport Platinum",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 37200,
-   "ext_color": "Dark Emerald Metallic",
-   "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
-   "vin": "1GYS4GKL3PR407100",
-   "new_arrival": true
   },
   {
    "stock": "C15328A",
@@ -3330,6 +3300,21 @@
    "price": 46168
   },
   {
+   "stock": "CP2044",
+   "year": 2021,
+   "make": "Cadillac",
+   "model": "Escalade",
+   "trim": "Premium Luxury Platinum",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 47800,
+   "ext_color": "Black Raven",
+   "int_color": "Whisper Beige With Gideon Accents, Full Leather Seats With Semi-Aniline Leather Seating Surfaces With Mini-Chevron Perforated Inserts",
+   "vin": "1GYS4DKL8MR199449",
+   "price": 57910
+  },
+  {
    "stock": "C14987A",
    "year": 2022,
    "make": "Cadillac",
@@ -3342,7 +3327,8 @@
    "ext_color": "Sandstone Metallic",
    "int_color": "Whisper Beige With Gideon Accents, Full Leather Seats With Semi-Aniline Leather Seating Surfaces With Mini-Chevron Perforated Inserts",
    "vin": "1GYS4RKL7NR357424",
-   "new_arrival": true
+   "new_arrival": true,
+   "price": 62420
   },
   {
    "stock": "C15308H",
@@ -3810,21 +3796,6 @@
    "vin": "1FM5K8GCXNGB52473"
   },
   {
-   "stock": "C15097A",
-   "year": 2026,
-   "make": "Ford",
-   "model": "F-150",
-   "trim": "LARIAT",
-   "condition": "Pre-owned",
-   "body": "Truck",
-   "photos": [],
-   "miles": 10500,
-   "ext_color": "Avalanche",
-   "int_color": "Black/Medium Dark Slate",
-   "vin": "1FTFW5L5XTKE19009",
-   "price": 57425
-  },
-  {
    "stock": "CT2277",
    "year": 2025,
    "make": "GMC",
@@ -4041,7 +4012,7 @@
    "ext_color": "Onyx Black",
    "int_color": "Jet Black, Perforated Leather-Appointed Seating",
    "vin": "1GKS2BKT5RR413938",
-   "price": 60161
+   "price": 59581
   },
   {
    "stock": "CP2017A",
@@ -4235,7 +4206,6 @@
    "ext_color": "Tuxedo Black Metallic",
    "int_color": "Charcoal Black",
    "vin": "1LNHL9EK0DG614192",
-   "new_arrival": true,
    "price": 10618
   },
   {
@@ -4279,7 +4249,6 @@
    "photos": [],
    "miles": 96500,
    "vin": "4JGDF6EE1JB026745",
-   "new_arrival": true,
    "price": 18506
   },
   {
@@ -4325,7 +4294,6 @@
    "ext_color": "Dark Gray Metallic",
    "int_color": "Gray",
    "vin": "JF2SJAGC4GH534613",
-   "new_arrival": true,
    "price": 10315
   },
   {
@@ -4344,5 +4312,5 @@
    "price": 70958
   }
  ],
- "prices_checked_at": "2026-12-24T14:23:00Z"
+ "prices_checked_at": "2026-12-25T14:23:00Z"
 }
