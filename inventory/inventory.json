@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source_rows": 248,
  "kept": 246,
  "cars": [
@@ -1847,7 +1847,6 @@
    "ext_color": "Crystal White Tricoat",
    "int_color": "Cirrus, Leather Seating Surfaces With Mini-Perforated Inserts",
    "vin": "1GYKNDRS8TZ125764",
-   "new_arrival": true,
    "price": 62120
   },
   {
@@ -3327,7 +3326,6 @@
    "ext_color": "Sandstone Metallic",
    "int_color": "Whisper Beige With Gideon Accents, Full Leather Seats With Semi-Aniline Leather Seating Surfaces With Mini-Chevron Perforated Inserts",
    "vin": "1GYS4RKL7NR357424",
-   "new_arrival": true,
    "price": 62420
   },
   {
@@ -3981,8 +3979,7 @@
    "miles": 42400,
    "ext_color": "White Frost Tricoat",
    "int_color": "Light Shale Perforated Leather Seating Surfaces With Teak Interior Decor",
-   "vin": "1GKS2DKL4RR194045",
-   "new_arrival": true
+   "vin": "1GKS2DKL4RR194045"
   },
   {
    "stock": "C15104A",
@@ -4312,5 +4309,5 @@
    "price": 70958
   }
  ],
- "prices_checked_at": "2026-12-25T14:23:00Z"
+ "prices_checked_at": "2026-12-26T13:33:08Z"
 }
