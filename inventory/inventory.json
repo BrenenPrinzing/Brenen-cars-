@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "source_rows": 246,
  "kept": 244,
  "cars": [
@@ -248,7 +248,7 @@
    "year": 2026,
    "make": "Cadillac",
    "model": "CT5",
-   "trim": "Premium Luxury",
+   "trim": "",
    "condition": "New",
    "body": "Sedan",
    "photos": [
@@ -259,7 +259,6 @@
     "photos/C15224/site-05.jpg"
    ],
    "ext_color": "Summit White",
-   "int_color": "Sahara Beige With Jet Black Accents, Leather Seating Surfaces",
    "vin": "1G6DS5RK2T0125392",
    "price": 51995
   },
@@ -745,7 +744,7 @@
    "year": 2026,
    "make": "Cadillac",
    "model": "Escalade",
-   "trim": "V-Series",
+   "trim": "",
    "condition": "New",
    "body": "SUV",
    "photos": [
@@ -756,7 +755,6 @@
     "photos/C15134/site-05.jpg"
    ],
    "ext_color": "Vibrant White Tricoat",
-   "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
    "vin": "1GYS9HK94TR449040",
    "price": 168234
   },
@@ -765,7 +763,7 @@
    "year": 2026,
    "make": "Cadillac",
    "model": "Escalade",
-   "trim": "V-Series",
+   "trim": "",
    "condition": "New",
    "body": "SUV",
    "photos": [
@@ -776,7 +774,6 @@
     "photos/C15142/site-05.jpg"
    ],
    "ext_color": "Vibrant White Tricoat",
-   "int_color": "Jet Black, Full Semi-Aniline Leather Seats With Mondrian Quilting",
    "vin": "1GYS9HK9XTR449088",
    "price": 168234
   },
@@ -4252,5 +4249,5 @@
    "price": 70605
   }
  ],
- "prices_checked_at": "2026-12-27T14:23:00Z"
+ "prices_checked_at": "2026-12-28T13:51:53Z"
 }
