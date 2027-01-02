@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "source_rows": 237,
  "kept": 236,
  "cars": [
@@ -3630,21 +3630,6 @@
    "price": 20267
   },
   {
-   "stock": "CT2336",
-   "year": 2017,
-   "make": "GMC",
-   "model": "Terrain",
-   "trim": "SLE",
-   "condition": "Pre-owned",
-   "body": "SUV",
-   "photos": [],
-   "miles": 129500,
-   "ext_color": "Graphite Gray Metallic",
-   "int_color": "Jet Black, Premium Cloth Seat Trim",
-   "vin": "2GKFLSEK3H6292466",
-   "new_arrival": true
-  },
-  {
    "stock": "C14840A",
    "year": 2024,
    "make": "GMC",
@@ -3818,6 +3803,21 @@
    "int_color": "Black",
    "vin": "5XYRK4LF1PG246052",
    "price": 26604
+  },
+  {
+   "stock": "CT2336A",
+   "year": 2014,
+   "make": "Kia",
+   "model": "Soul",
+   "trim": "Base",
+   "condition": "Pre-owned",
+   "body": "SUV",
+   "photos": [],
+   "miles": 178200,
+   "ext_color": "Bright Silver",
+   "int_color": "Black",
+   "vin": "KNDJN2A27E7731878",
+   "new_arrival": true
   },
   {
    "stock": "B18979A",
@@ -4035,5 +4035,5 @@
    "price": 33274
   }
  ],
- "prices_checked_at": "2027-01-01T14:23:00Z"
+ "prices_checked_at": "2027-01-02T13:38:19Z"
 }
